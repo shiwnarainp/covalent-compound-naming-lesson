@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Covalent Compound Naming Lesson</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Red+Hat+Text:wght@400;500;700&family=Red+Hat+Mono:wght@500;700&display=swap">
+<style>
+/* Covalent Compound Naming Lesson: Greek-prefix naming engine with conventional vowel elision; simplified ball-and-stick models in neutral atom colors (not subatomic particle colors); module rail on top; large digit buttons (significant = solid fill + underline, not significant = dashed outline + dimmed: shape, not only color); exact decimal arithmetic; each station pairs an interactive model (left) with tasks (right), stacking on narrow screens. Dark navy palette on bare :root; light via prefers-color-scheme (Auto) or data-theme="light"; header toggle cycles Auto/Light/Dark. Particle colors: protons red, neutrons blue, electrons grey. Atom status rings: green = complete outer shell, amber dashed = needs more shared pairs, red = too many shared pairs (always with a text label). */
+:root{
+  color-scheme:dark;
+  --bg:#0b1020; --bg2:#10172b; --panel:#141c33; --panel2:#1a2440; --ink:#e9edf8; --muted:#9ba6c4; --line:#2a3657;
+  --accent:#5eead4; --accent-ink:#042f2e; --glow:rgba(94,234,212,.18); --water:rgba(125,211,252,.35); --pos:#ffb547; --neg:#c4a3ff; --dens:#d6dbe6;
+  --pro:#ff5a5f; --neu:#4f8dff; --ele:#c9d1dd;
+  --cat:#ffb547; --cat-soft:rgba(255,181,71,.16); --an:#c4a3ff; --an-soft:rgba(196,163,255,.16);
+  --ok:#5fdc8f; --ok-soft:#12321f; --no:#ff7b7b; --no-soft:#3b1b20; --warn-soft:#3a2e12;
+  --bg-glow:#1d2a55; --stage-hi:#1a2446; --bulb:#ffe066;
+  --particle-edge:#0b1020; --shadow:rgba(0,0,0,.4);
+  --display:"Red Hat Display",ui-sans-serif,system-ui,sans-serif;
+  --body:"Red Hat Text",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Red Hat Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r:12px;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f1f3f9; --bg2:#f7f8fc; --panel:#ffffff; --panel2:#eef1f8; --ink:#141a2e; --muted:#4d5672; --line:#cfd5e6;
+    --accent:#0f766e; --accent-ink:#ffffff; --glow:rgba(15,118,110,.12); --water:rgba(3,105,161,.22); --pos:#a35a00; --neg:#6a3fc8; --dens:#3a4058;
+    --pro:#d42a3c; --neu:#1d5fd8; --ele:#5b6475;
+    --cat:#a35a00; --cat-soft:rgba(163,90,0,.1); --an:#6a3fc8; --an-soft:rgba(106,63,200,.1);
+    --ok:#12733f; --ok-soft:#dcf2e4; --no:#bd2537; --no-soft:#fbe4e7; --warn-soft:#fbefcf;
+    --bg-glow:#dfe6fb; --stage-hi:#ffffff; --bulb:#e0a800;
+    --particle-edge:#ffffff; --shadow:rgba(20,26,46,.16);
+    color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f1f3f9; --bg2:#f7f8fc; --panel:#ffffff; --panel2:#eef1f8; --ink:#141a2e; --muted:#4d5672; --line:#cfd5e6;
+  --accent:#0f766e; --accent-ink:#ffffff; --glow:rgba(15,118,110,.12); --water:rgba(3,105,161,.22); --pos:#a35a00; --neg:#6a3fc8; --dens:#3a4058;
+  --pro:#d42a3c; --neu:#1d5fd8; --ele:#5b6475;
+  --cat:#a35a00; --cat-soft:rgba(163,90,0,.1); --an:#6a3fc8; --an-soft:rgba(106,63,200,.1);
+  --ok:#12733f; --ok-soft:#dcf2e4; --no:#bd2537; --no-soft:#fbe4e7; --warn-soft:#fbefcf;
+  --bg-glow:#dfe6fb; --stage-hi:#ffffff; --bulb:#e0a800;
+  --particle-edge:#ffffff; --shadow:rgba(20,26,46,.16);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:radial-gradient(900px 500px at 80% -10%,var(--bg-glow) 0%,transparent 60%),var(--bg);background-color:var(--bg);background-repeat:no-repeat;color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.55;margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
+.wrap{max-width:1160px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,4.4vw,3rem);font-weight:900;letter-spacing:-.02em}
+h2{font-size:1.55rem;font-weight:900}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)} .small{font-size:.88rem}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:700;padding:8px 14px;border-radius:9px;cursor:pointer;line-height:1.2}
+.btn:hover{box-shadow:0 0 0 4px var(--glow)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent)}
+.btn.ghost[aria-pressed="true"]{border-color:var(--accent);background:var(--glow)}
+.btn.sm{padding:5px 10px;font-size:.86rem}
+.btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.stack{display:grid;gap:14px}
+select,input[type=text],input:not([type]){background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-width:0}
+input[type=text],input:not([type]){font-family:var(--mono);font-size:1rem;width:100%}
+input.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+input.no{border-color:var(--no);background:var(--no-soft)}
+input:disabled{opacity:1}
+input[type=range]{accent-color:var(--accent);width:100%}
+textarea{width:100%;min-height:150px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:var(--mono);font-size:.84rem;color:var(--ink)}
+.top{padding-block:24px 4px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+.top .sub{color:var(--muted);max-width:60ch}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.goals{margin-top:16px;border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:10px 16px}
+.goals summary{cursor:pointer;font-weight:700}
+.goals .g{display:grid;gap:10px;margin-top:10px;max-width:80ch}
+.goals ol{margin:4px 0 0;padding-left:22px}
+.rail{display:flex;gap:6px;overflow-x:auto;margin-top:16px;padding-bottom:4px}
+.rail button{flex:none;display:grid;gap:1px;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 12px;cursor:pointer;min-width:118px}
+.rail .n{font-family:var(--mono);font-size:.7rem;color:var(--muted)} .rail .t{font-weight:700;font-size:.92rem}
+.rail button[aria-current="true"]{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+.rail button.done .n{color:var(--ok)}
+.progress{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.progress .bar{flex:1 1 220px;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.progress .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--ok))}
+.progress .lbl{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+main section{display:grid;gap:18px;margin-top:22px}
+.shead{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-start}
+.shead .t{display:grid;gap:6px;max-width:74ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:12px;align-content:start;min-width:0}
+.card.alt{background:var(--panel2)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.wide{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px}
+@media (max-width:880px){.grid2,.wide{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.note{border-left:4px solid var(--accent);background:var(--bg2);padding:10px 14px;border-radius:0 8px 8px 0}
+.note.mis{border-left-color:var(--no)} .note.ok{border-left-color:var(--ok)}
+.brief{border:1px solid var(--accent);background:linear-gradient(135deg,var(--glow),transparent 70%);border-radius:var(--r);padding:14px 18px;display:grid;gap:6px}
+.keyidea{border:1px dashed var(--accent);border-radius:8px;padding:8px 12px;font-size:.94rem}
+.fb{min-height:1.4em;font-weight:700}
+.fb.ok{color:var(--ok)} .fb.no{color:var(--no)}
+.hint{background:var(--warn-soft);padding:8px 12px;border-radius:8px}
+.badge{display:inline-block;font-family:var(--mono);font-size:.74rem;padding:2px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.badge.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent} .badge.no{background:var(--no-soft);color:var(--no);border-color:transparent}
+.starter{font-size:.88rem;color:var(--muted);font-style:italic}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:center}
+thead th{background:var(--panel2)}
+td input{max-width:120px;margin:auto}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.86rem}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:5px}
+.dot.p{background:var(--pro)} .dot.n{background:var(--neu)} .dot.e{background:var(--ele)}
+.caption{font-size:.83rem;color:var(--muted)}
+.stage{background:radial-gradient(circle at 50% 46%,var(--stage-hi),var(--bg2) 72%);border:1px solid var(--line);border-radius:var(--r);padding:6px;min-width:0}
+svg text{font-family:var(--mono),monospace}
+.fields .fld{align-content:end}
+.readout{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.ro{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;display:grid;gap:2px}
+.ro span{font-size:.76rem;color:var(--muted)} .ro b{font-family:var(--mono);font-size:1.15rem}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.fld{display:grid;gap:4px;font-size:.84rem;color:var(--muted);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1px solid var(--line);background:var(--panel2);border-radius:8px;padding:5px 10px;cursor:pointer;font-weight:700;font-size:.88rem}
+.chips button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+fieldset.mc{border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;display:grid;gap:6px;margin:0;min-width:0}
+fieldset.mc legend{font-weight:700;padding:0 6px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:6px 8px;border-radius:8px;cursor:pointer}
+.opt:hover{background:var(--panel2)}
+.opt input{margin-top:5px;accent-color:var(--accent);flex:none}
+.big{font-family:var(--mono);font-size:1.6rem;font-weight:700}
+.eq{font-family:var(--mono);font-size:1.02rem}
+.term{border:0;background:none;padding:0;color:var(--accent);text-decoration:underline dotted;cursor:help;font:inherit}
+.tip{position:absolute;z-index:30;max-width:280px;background:var(--panel2);border:1px solid var(--accent);border-radius:8px;padding:8px 10px;font-size:.88rem;box-shadow:0 10px 30px var(--shadow)}
+.mini{display:grid;gap:6px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px;max-width:320px}
+.fq{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);padding:14px 16px;display:grid;gap:10px;min-width:0}
+.fq.ok{border-color:var(--ok)} .fq.no{border-color:var(--no)}
+.fq .qh{display:flex;gap:10px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.fq .qn{font-family:var(--mono);color:var(--accent);font-weight:700}
+.fq .exp{background:var(--no-soft);border-radius:8px;padding:8px 12px;font-size:.92rem}
+.scoreline{font-family:var(--display);font-size:2.2rem;font-weight:900}
+.qchips{display:flex;flex-wrap:wrap;gap:6px}
+.qchips button{width:40px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);cursor:pointer;font-family:var(--mono);font-weight:700}
+.qchips button.ok{color:var(--ok);border-color:var(--ok)} .qchips button.no{color:var(--no);border-color:var(--no)}
+.swatch{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:5px}
+.ptable{display:grid;grid-template-columns:repeat(8,minmax(38px,1fr));gap:5px;max-width:540px}
+.ptable .gh{font-family:var(--mono);font-size:.68rem;color:var(--muted);text-align:center;align-self:end}
+.elb{border:1px solid var(--line);border-top-width:5px;background:var(--panel2);border-radius:8px;padding:3px 2px;display:grid;justify-items:center;cursor:pointer;min-height:50px;line-height:1.1}
+.elb .z{font-family:var(--mono);font-size:.62rem;color:var(--muted)} .elb .s{font-family:var(--display);font-weight:900;font-size:1.05rem}
+.elb.metal{border-top-color:var(--cat)} .elb.nonmetal{border-top-color:var(--an)} .elb.noble{border-top-color:var(--muted)} .elb.metalloid{border-top-color:var(--ok)}
+.elb[aria-pressed="true"]{outline:3px solid var(--accent);outline-offset:1px}
+.elb.seen .z::after{content:" •";color:var(--accent)}
+.gap{visibility:hidden}
+.keyrow{display:flex;flex-wrap:wrap;gap:12px;font-size:.82rem;color:var(--muted)}
+.keyrow i{display:inline-block;width:14px;height:5px;border-radius:2px;margin-right:5px;vertical-align:2px}
+svg.atom{width:100%;max-width:330px;height:auto;display:block;margin:auto}
+svg.lewis{width:150px;height:auto;display:block}
+svg.big{width:100%;height:auto;display:block;touch-action:none;user-select:none}
+svg.big .mv{cursor:grab}
+svg.big .mv:focus{outline:none} svg.big .mv:focus circle,svg.big .tgt:focus .ring{stroke:var(--accent);stroke-width:4}
+svg.big .tgt{cursor:pointer} svg.big .tgt:focus{outline:none}
+.sel circle{stroke:var(--accent)!important;stroke-width:4!important}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.ion{display:inline-grid;place-items:center;min-width:58px;height:58px;padding:0 6px;border-radius:30px;font-family:var(--mono);font-weight:700;font-size:1.02rem;border:3px solid;background:var(--panel2);color:var(--ink);cursor:grab;line-height:1}
+.ion small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);margin-top:2px}
+.ion.cat{border-color:var(--cat);background:var(--cat-soft)} .ion.an{border-color:var(--an);background:var(--an-soft)}
+.ion[aria-pressed="true"]{box-shadow:0 0 0 4px var(--glow)}
+.ion.sm{min-width:44px;height:44px;font-size:.86rem;cursor:default}
+.zone{border:2px dashed var(--line);border-radius:12px;min-height:120px;padding:12px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;align-items:center}
+.zone.over{border-color:var(--accent);background:var(--glow)}
+.zone .ph{color:var(--muted);font-size:.9rem}
+.counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.counter{display:flex;align-items:center;gap:10px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.counter .cb{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);font-weight:900;font-size:1.1rem;cursor:pointer}
+.counter .cb:disabled{opacity:.4;cursor:not-allowed}
+.counter b{font-family:var(--mono);font-size:1.4rem;min-width:1.4em;text-align:center}
+.netbox{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.net{font-family:var(--display);font-size:2.3rem;font-weight:900;line-height:1}
+.net.zero{color:var(--ok)} .net.off{color:var(--no)}
+.steps4{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;font-size:.84rem}
+.steps4 span{border:1px solid var(--line);border-radius:8px;padding:4px 8px;color:var(--muted)}
+.steps4 span.ok{border-color:var(--ok);color:var(--ok)}
+.tchips{display:flex;flex-wrap:wrap;gap:6px}
+.tchips button{border:1px solid var(--line);background:var(--panel2);border-radius:8px;padding:4px 9px;cursor:pointer;font-family:var(--mono);font-weight:700;font-size:.84rem}
+.tchips button[aria-current="true"]{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+.tchips button.ok{color:var(--ok);border-color:var(--ok)}
+.condgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.condgrid{grid-template-columns:minmax(0,1fr)}}
+.cond{border:1px solid var(--line);background:var(--panel2);border-radius:var(--r);padding:12px;display:grid;gap:8px;align-content:start}
+.cond.ok{border-color:var(--ok)} .cond.no{border-color:var(--no)}
+.cond svg{width:100%;height:auto;display:block}
+@keyframes drift{0%{transform:translate(0,0)}33%{transform:translate(7px,-5px)}66%{transform:translate(-6px,4px)}100%{transform:translate(4px,6px)}}
+.mob{animation:drift 2.2s ease-in-out infinite alternate;transform-box:fill-box}
+.shiftg{transition:transform .9s ease}
+.glosspanel{margin-top:14px;border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:14px 16px;display:grid;gap:10px}
+.glossterms{display:flex;flex-wrap:wrap;gap:6px}
+.glossterms button{border:1px solid var(--line);background:var(--panel2);border-radius:8px;padding:4px 10px;cursor:pointer;font-weight:700;font-size:.86rem}
+.glossterms button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+.glossdef{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--bg2);border-radius:10px;padding:10px 14px}
+.m2t th,.m2t td{padding:4px 5px;font-size:.88rem}
+.m2t td input{max-width:58px;padding:5px 6px}
+.m2t select{padding:5px 4px}
+.fq>.btn,.fq>div>.btn{justify-self:start}
+.formula{font-family:var(--mono);font-size:1.5rem;font-weight:700}
+body.still *{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.mbank{display:flex;flex-wrap:wrap;gap:8px}
+.mbank button{display:grid;place-items:center;width:62px;height:62px;border-radius:50%;border:2px solid var(--line);background:var(--panel2);cursor:grab;font-family:var(--display);font-weight:900;font-size:1.2rem;line-height:1}
+.mbank button small{font-family:var(--mono);font-size:.6rem;font-weight:500;color:var(--muted)}
+.mbank button:hover{border-color:var(--accent)}
+svg.big .atm{cursor:grab} svg.big .bh{cursor:pointer}
+svg.big .atm:focus,svg.big .bh:focus{outline:none} svg.big .atm:focus .fr,svg.big .bh:focus .fr{stroke:var(--accent);stroke-width:3}
+.alist{display:grid;gap:4px;font-size:.88rem}
+.alist div{display:flex;gap:8px;align-items:center;padding:4px 8px;border-radius:8px;background:var(--bg2)}
+.alist .ok{color:var(--ok)} .alist .under{color:var(--cat)} .alist .over{color:var(--no)}
+.sortrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:6px 8px;border-radius:8px;background:var(--bg2)}
+.sortrow.ok{outline:2px solid var(--ok)} .sortrow.no{outline:2px solid var(--no)}
+.mpbar{display:grid;grid-template-columns:150px 1fr 90px;gap:8px;align-items:center;font-size:.88rem}
+.mpbar .tr{height:14px;background:var(--line);border-radius:7px;overflow:hidden}
+.mpbar .tr i{display:block;height:100%;border-radius:7px}
+.optsvg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.optsvg label{border:1px solid var(--line);border-radius:10px;padding:6px;display:grid;gap:4px;justify-items:center;cursor:pointer;background:var(--panel2)}
+.optsvg label:has(input:checked){border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+.optsvg svg{width:100%;max-width:170px;height:auto}
+.enb{background:color-mix(in srgb,var(--accent) calc(var(--enx) * 60%),var(--panel2))}
+.tok{border:2px solid var(--line);background:var(--panel2);border-radius:8px;padding:4px 12px;font-family:var(--mono);font-weight:700;font-size:1.15rem;cursor:grab}
+.tok[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+svg.big .dz{cursor:pointer} svg.big .dz:focus{outline:none} svg.big .dz:focus circle{stroke:var(--accent);stroke-width:4}
+@keyframes shift{from{transform:translateX(0)}to{transform:translateX(var(--dx))}}
+@media print{.tools,.rail,.progress,.goals,#aSubmit,#retry,#printB{display:none!important}}
+.digits{display:flex;flex-wrap:wrap;gap:4px;align-items:flex-end;margin:4px 0}
+.dg{min-width:44px;height:58px;border:2px solid var(--line);background:var(--panel2);border-radius:10px;font-family:var(--mono);font-size:1.9rem;font-weight:700;color:var(--ink);cursor:pointer;position:relative;line-height:1}
+.dg.sign{border:0;background:none;display:inline-grid;place-items:center;cursor:default}
+.dg[aria-pressed="true"]{border-color:var(--accent);background:var(--glow);box-shadow:0 0 0 3px var(--glow)}
+.dg.is-sig{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.dg.is-not{opacity:.45;border-style:dashed;background:transparent}
+.dg:disabled{cursor:default}
+.dg.m-first{outline:3px solid var(--ok);outline-offset:2px}
+.dg.m-kept{background:var(--glow)}
+.dg.m-last{background:var(--accent);color:var(--accent-ink);border:3px solid var(--ink)}
+.dg.m-next{border:3px dashed var(--pos);background:var(--warn-soft)}
+.dg.m-last::after{content:"last kept";position:absolute;left:50%;transform:translateX(-50%);bottom:-18px;font-size:.6rem;font-family:var(--body);white-space:nowrap;color:var(--ink);opacity:.9}
+.dg.m-next::after{content:"decider";position:absolute;left:50%;transform:translateX(-50%);bottom:-18px;font-size:.6rem;font-family:var(--body);white-space:nowrap;color:var(--ink)}
+.dtask{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;gap:6px;margin-top:8px}
+.dtask.done{border-color:var(--ok)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.bignum{font-family:var(--mono);font-size:2rem;font-weight:700;letter-spacing:.06em;margin-right:24px}
+.ambz{display:inline-block;border:2px dashed var(--muted);border-radius:6px;padding:0 3px;margin:0 1px;opacity:.75}
+.steplist{margin:14px 0 0;padding-left:22px;display:grid;gap:4px}
+.upbadge{display:inline-block;background:var(--ok);color:var(--particle-edge);font-weight:900;border-radius:6px;padding:0 6px}
+.okcard{border-color:var(--ok)!important}
+.cols{font-family:var(--mono);font-size:1.35rem;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:inline-grid;gap:2px;justify-self:start}
+.crow{display:flex}.crow.res{border-top:2px solid var(--ink);margin-top:4px;padding-top:4px}
+.cop{width:1.4em;color:var(--muted)}
+.cc{width:.9em;text-align:center}.cc.dot{width:.5em}
+.cc.hit{background:var(--accent);color:var(--accent-ink);border-radius:4px}
+.cc.beyond{opacity:.35;text-decoration:line-through}
+.tbl4{border-collapse:collapse;font-size:.92rem;justify-self:start}.tbl4 th,.tbl4 td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left}.tbl4 th.eq{font-family:var(--mono);font-size:1.05rem}.tbl4 select{min-width:64px}.tbl4 select.no{border-color:var(--no);outline:2px solid var(--no)}
+.prem{background:var(--bg2);border-radius:8px;padding:8px 10px;margin-top:8px;display:grid;gap:2px}
+.sortrow .chips button{font-size:.8rem}
+.calcpanel{position:fixed;right:16px;bottom:16px;width:320px;max-height:calc(100vh - 32px);overflow:auto;z-index:40;background:var(--panel);border:1px solid var(--accent);border-radius:14px;box-shadow:0 18px 50px var(--shadow,rgba(0,0,0,.4));padding:12px;display:grid;gap:8px}
+.calcpanel>*{min-width:0}
+@media (max-width:560px){.calcpanel{left:8px;right:8px;width:auto;max-width:calc(100vw - 16px);bottom:8px;max-height:70vh}.calcout{font-size:1.35rem}.ck{height:40px}}
+.calcin{font-family:var(--mono);font-size:1.05rem;width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--ink)}
+.calcout{font-family:var(--mono);font-size:1.7rem;font-weight:700;text-align:right;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:2.2em;overflow-x:auto;white-space:nowrap}
+.calcout.err{color:var(--no);font-size:1rem}
+.calckeys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.ck{height:44px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font-family:var(--mono);font-weight:700;font-size:1.05rem;cursor:pointer}
+.ck:hover{border-color:var(--accent)}.ck.op{color:var(--accent)}.ck.eq{grid-column:span 2;background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.calchist{display:grid;gap:4px;max-height:150px;overflow:auto}
+.ch{display:flex;justify-content:space-between;gap:8px;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-family:var(--mono);font-size:.82rem;color:var(--ink);cursor:pointer}
+.ch span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ch b{white-space:nowrap}
+@media print{#printReport button.dg{display:inline-grid!important;place-items:center}#printReport .dg.is-sig{background:#ddd!important;color:#000!important}}
+.ptgrid8{display:grid;grid-template-columns:24px repeat(8,minmax(0,1fr));gap:3px;max-width:520px}.ptgrid8 .hd{font-size:.7rem;color:var(--muted);text-align:center;font-family:var(--mono);align-self:center}
+.ptc.el{min-height:40px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:6px;cursor:pointer;display:grid;place-items:center;line-height:1.05;padding:2px}.ptc.el b{font-size:.95rem}.ptc .v{font-size:.62rem;font-family:var(--mono)}
+.ptc.el.sel{outline:3px solid var(--ink);outline-offset:-1px}.ptc.el.okc{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--panel2))}.ptc.el.noc{border-color:var(--no)}
+.chips .ptc.el{min-width:46px}
+.ionbox{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin:8px 0}.bigion{font-family:var(--mono);font-size:3rem;font-weight:900;min-width:120px;text-align:center}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;margin:0;flex:1 1 240px}.info div{border-bottom:1px solid var(--line);padding:3px 0}.info dt{font-size:.75rem;color:var(--muted)}.info dd{margin:0;font-weight:700}
+.pr1{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}.pr1 select.ok{border-color:var(--ok)}.pr1 select.no{border-color:var(--no);outline:2px solid var(--no)}
+.bigf{font-family:var(--mono);font-size:1.6rem;margin:0}
+.builder{display:grid;gap:10px;margin-top:8px}.banks{display:grid;grid-template-columns:1fr 1fr;gap:10px}.banks .chips button{font-family:var(--mono);font-weight:700}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-height:120px;border:2px dashed var(--line);border-radius:12px;padding:10px}.work.over{border-color:var(--accent);background:var(--glow)}
+.wcol{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;align-items:center}.wcol .row{flex-basis:100%}
+.itile{display:inline-grid;place-items:center;min-width:54px;height:54px;padding:0 8px;border-radius:50%;font-family:var(--mono);font-weight:800;font-size:1rem;border:2px solid}.itile.poly{border-radius:12px}
+.itile.cat{background:color-mix(in srgb,#d97706 22%,var(--panel2));border-color:#d97706}.itile.ani{background:color-mix(in srgb,#7c3aed 20%,var(--panel2));border-color:#7c3aed}
+.charges{font-family:var(--mono);margin:0}.okt{color:var(--ok)}.not{color:var(--no)}
+.fin{font-family:var(--mono);font-size:1.05rem;max-width:200px}.fprev{font-family:var(--mono);font-size:1.3rem;font-weight:700;color:var(--accent);min-width:60px}.fprevbig{font-family:var(--mono);font-size:1.2rem;margin:0}
+.pq{display:grid;gap:6px;padding:8px 10px;border:1px solid var(--line);border-radius:10px}.pq.okq{border-color:var(--ok)}.pq.noq{border-color:var(--no)}
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bin{min-height:120px;border:2px dashed var(--line);border-radius:12px;padding:8px;display:grid;gap:6px;align-content:start}.bin>b{text-align:center;font-size:.85rem}.bin.over{border-color:var(--accent);background:var(--glow)}.tray{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.sitem{border:1px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--panel2);display:grid;gap:4px;cursor:grab;min-width:150px}.sitem.okq{border-color:var(--ok)}.sitem.noq{border-color:var(--no)}.sbtns{display:flex;gap:4px;flex-wrap:wrap}
+.ptc.el.k-metal{background:color-mix(in srgb,#d97706 18%,var(--panel2))}.ptc.el.k-nonmetal{background:color-mix(in srgb,var(--accent) 22%,var(--panel2))}.ptc.el.k-metalloid{background:repeating-linear-gradient(45deg,var(--panel2) 0 5px,var(--line) 5px 6px)}
+.bignum{font-family:var(--display);font-size:4.5rem;font-weight:900;text-align:center;color:var(--accent);line-height:1}.molfig{margin:0;display:grid;justify-items:center;gap:2px}.wrongx{text-decoration:line-through;text-decoration-color:var(--no)}.prefdet{margin:8px 0}.prefdet summary{cursor:pointer;font-weight:700}.tbl4.pref{max-width:240px}
+h3.subh{margin:18px 0 0}.wide>.stack,.wide>.note{align-self:start}
+@media (max-width:560px){.bins,.banks,.work{grid-template-columns:1fr}.bigion{font-size:2.3rem}.ptc.el b{font-size:.78rem}.ptc .v{font-size:.5rem}}
+.ptgrid8{width:100%}.ptgrid8 .ptc.el{min-width:0;overflow:hidden}.ptgrid8>*{min-width:0}
+#printReport{display:none}
+.prpanel{margin-top:14px;border:1px solid var(--accent);background:var(--panel);border-radius:var(--r);padding:14px 16px;display:grid;gap:10px}
+@media print{
+ body.printing>*{display:none!important}
+ body.printing>#printReport{display:block!important}
+ body.printing{background:#fff!important;padding:0!important;font-size:10.5pt}
+ #printReport{color:#111}
+ #printReport button,#printReport input[type=range],#printReport [data-hint]{display:none!important}
+ #printReport button.term{display:inline!important;color:inherit;text-decoration:none;padding:0;border:0;background:none}
+ #printReport .chips button[aria-pressed="true"],#printReport .tchips button[aria-current="true"]{display:inline-flex!important;border:1px solid #333!important;box-shadow:none!important}
+ #printReport .pr-mod{break-before:page}
+ #printReport .card,#printReport .stage{background:#fff!important;border:1px solid #bbb!important;box-shadow:none!important}
+ #printReport .fq,#printReport fieldset,#printReport .ro,#printReport svg,#printReport .pr-fig,#printReport table,#printReport .note{break-inside:avoid}
+ #printReport .wide,#printReport .grid2{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)!important}
+ #printReport svg.big{max-height:300px}
+ #printReport textarea{border:1px solid #888;min-height:0;height:auto;white-space:pre-wrap}
+ #printReport .pr-cover h1{font-size:22pt;margin:4px 0 10px}
+ #printReport .pr-tag{font-family:var(--mono);font-size:8pt;letter-spacing:.08em;text-transform:uppercase;color:#555;margin-bottom:6px}
+ #printReport table.pr-info,#printReport table.pr-status{width:100%;border-collapse:collapse;margin:8px 0}
+ #printReport table.pr-info th,#printReport table.pr-info td,#printReport table.pr-status th,#printReport table.pr-status td{border:1px solid #999;padding:5px 8px;text-align:left}
+ #printReport table.pr-info td{min-width:140px}
+ #printReport .pr-rep{white-space:pre-wrap;font-family:var(--mono);font-size:9pt;border:1px solid #999;padding:8px;border-radius:6px}
+ #printReport .pr-sign{margin-top:24px}
+ #printReport .pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ #printReport .pr-fig{margin:0;border:1px solid #bbb;border-radius:6px;padding:6px;display:grid;gap:4px;justify-items:center}
+ #printReport .pr-fig svg{max-width:100%;max-height:150px}
+ @page{margin:12mm}
+}
+</style>
+
+
+<header class="top"><div class="wrap">
+  <div class="stack" style="gap:6px"><p class="eyebrow">Regents Chemistry · Chemical bonding · Interactive lesson</p><h1>Covalent Compound Naming Lesson</h1>
+    <p class="sub">Master the prefixes!</p></div>
+  <div class="tools">
+    <label class="small muted" for="modeSel">Class length</label><select id="modeSel"><option value="30">30 min (streamlined)</option><option value="45">45 min (full)</option></select>
+    <label class="small muted" for="lvlSel">Level</label><select id="lvlSel"><option value="1">Beginning</option><option value="2">Developing</option><option value="3">Approaching</option><option value="4">Proficient</option></select>
+    <button class="btn ghost sm" id="printBtn" aria-expanded="false">PRINT</button>
+    <button class="btn ghost sm" id="glossBtn" aria-expanded="false">Glossary</button>
+    <button class="btn ghost sm" id="readBtn" aria-pressed="false">Read aloud: off</button>
+    <button class="btn ghost sm" id="motionBtn" aria-pressed="false">Reduce motion: off</button>
+    <button class="btn ghost sm" id="themeBtn" type="button" aria-label="Color theme: Auto (follows system setting). Activate to switch to Light.">Theme: Auto</button>
+  </div>
+</div></header>
+<main class="wrap">
+  <details class="goals"><summary>Learning goals</summary><div class="g">
+    <p><b>Essential question:</b> How can Greek prefixes help us name covalent compounds and determine their molecular formulas?</p>
+    <p><b>Today I will</b> use Greek prefixes and chemical naming rules to name covalent compounds and write their molecular formulas.</p>
+    <p><b>So I can</b> determine the correct name or chemical formula of a binary molecular compound using its elements and atom counts.</p>
+    <div><b>I am successful when I can:</b><ol><li>Distinguish ionic compounds from covalent molecular compounds.</li><li>Recognize binary molecular compounds containing two different nonmetal elements.</li><li>Identify the number of atoms represented by subscripts.</li><li>Recall the Greek prefixes for numbers 1–10.</li><li>Name the first element of a binary molecular compound.</li><li>Name the second element using a prefix and the ending -ide.</li><li>Apply the rule for omitting mono- on the first element.</li><li>Apply conventional vowel-elision rules when naming compounds.</li><li>Name binary molecular compounds from their formulas.</li><li>Write correct formulas from binary molecular compound names.</li><li>Explain why molecular formulas use prefixes rather than charge balancing.</li><li>Distinguish molecular naming rules from ionic naming rules.</li></ol></div>
+    <p class="small muted">NYSSLS HS-PS1-1, HS-PS1-2. Covers simple binary molecular compounds only; acids, organic compounds, and substances with special names use other naming systems.</p></div></details>
+  <div class="prpanel" id="prPanel" hidden></div>
+  <div class="glosspanel" id="gloss" hidden></div>
+  <nav class="rail" id="rail" aria-label="Modules"></nav>
+  <div class="progress" id="progress"></div>
+  <div id="views"></div>
+</main>
+
+<script>
+(function(){
+"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),f1=x=>x.toFixed(1),lerp=(a,b,k)=>a+(b-a)*k,ease=x=>{x=clamp(x,0,1);return x*x*(3-2*x)};
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+function sshuf(n,seed){let s=[...String(seed)].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){s=(Math.imul(s,1103515245)+12345)>>>0;const j=(s>>>8)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+const SUPD={0:'⁰',1:'¹',2:'²',3:'³',4:'⁴',5:'⁵',6:'⁶',7:'⁷',8:'⁸',9:'⁹'},SUBD='₀₁₂₃₄₅₆₇₈₉';
+const sup=q=>q===0?'':(Math.abs(q)===1?'':SUPD[Math.abs(q)])+(q>0?'⁺':'⁻');
+const toSub=s=>String(s).replace(/\d/g,d=>SUBD[d]);
+const fromSub=s=>String(s).replace(/[₀-₉]/g,c=>String(SUBD.indexOf(c))).replace(/\s+/g,'');
+const chg=q=>(q>0?'+':'−')+Math.abs(q);
+
+
+/* ---------- state ---------- */
+const KEY='covalent-naming-v1';
+const DEF=()=>({v:1,view:'c1',mode:45,level:2,still:false,
+ c1:{sort:{},q:{},pt:null},c2:{round:0,ans:{},ok:{},ref:null,cnt:{}},c3:{cur:null,t:{}},c4:{b:{},bi:0,bok:false,bdone:0,p:{}},c5:{t:{}},
+ m6:{a:{},sub:false,res:null,first:null},name:''});
+function load(){const d=DEF();try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.v===1)for(const k in d){if(s[k]!==undefined)d[k]=(d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(d[k],s[k]):s[k]}}catch(e){}return d}
+let S=load();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const still=()=>S.still||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const short=()=>S.mode===30;
+const mcOK=(q,st,k)=>st[k]!=null&&q.o[st[k]][1];
+
+/* ---------- exact decimal engine (BigInt; no binary floating point) ---------- */
+const SUPN={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-','⁺':'+'};
+const normIn=t=>String(t==null?'':t).trim().replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]/g,c=>SUPN[c]).replace(/[\s,]+/g,'').replace(/[−–]/g,'-').replace(/[×xX*·]/g,'x');
+function parseNum(t){const s=normIn(t);if(!s)return null;const m=s.match(/^([+-]?)(\d*\.?\d*)(?:(?:x10\^?|[eE])([+-]?\d+))?$/);if(!m||!/\d/.test(m[2]))return null;return {neg:m[1]==='-',mant:m[2],exp:m[3]!=null?parseInt(m[3],10):0,sci:m[3]!=null}}
+function toDec(p){let [ip,fp='']=p.mant.split('.');ip=ip||'0';let digits=(ip+fp).replace(/^0+(?=\d)/,'');let s=fp.length-p.exp,n=BigInt(digits||'0');if(s<0){n*=10n**BigInt(-s);s=0}return {n:p.neg?-n:n,s}}
+const D=t=>{const p=parseNum(t);return p?toDec(p):null};
+const P10=k=>10n**BigInt(k);
+function align(a,b){const s=Math.max(a.s,b.s);return [a.n*P10(s-a.s),b.n*P10(s-b.s),s]}
+const dAdd=(a,b)=>{const [x,y,s]=align(a,b);return {n:x+y,s}},dSub=(a,b)=>{const [x,y,s]=align(a,b);return {n:x-y,s}},dMul=(a,b)=>({n:a.n*b.n,s:a.s+b.s});
+const dDiv=(a,b)=>({n:(a.n*P10(b.s+40))/(b.n*P10(a.s)),s:40});
+const dEq=(a,b)=>{const [x,y]=align(a,b);return x===y};
+const dAbs=a=>({n:a.n<0n?-a.n:a.n,s:a.s});
+function dRound(a,place){if(place>=a.s)return {n:a.n*P10(place-a.s),s:place};const f=P10(a.s-place);let q=a.n/f;const r=a.n%f,ar=r<0n?-r:r;if(ar*2n>=f)q+=a.n<0n?-1n:1n;return place>=0?{n:q,s:place}:{n:q*P10(-place),s:0}}
+function msd(a){const d=(a.n<0n?-a.n:a.n).toString();return d.length-1-a.s}
+function roundSig(a,k){if(a.n===0n)return {dec:{n:0n,s:Math.max(0,k-1)},place:Math.max(0,k-1)};let place=k-1-msd(a),r=dRound(a,place);if(r.n!==0n&&msd(r)>msd(a)){place-=1;r=dRound(r,place)}return {dec:r,place}}
+function dStr(a){const neg=a.n<0n;let d=(neg?-a.n:a.n).toString();if(a.s>0){d=d.padStart(a.s+1,'0');d=d.slice(0,-a.s)+'.'+d.slice(-a.s)}return (neg?'-':'')+d}
+const SUPS={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻'};
+const supStr=n=>String(n).split('').map(c=>SUPS[c]).join('');
+function sciStr(a,k){const r=roundSig(a,k).dec,neg=r.n<0n,e=r.n===0n?0:msd(r);let d=(neg?-r.n:r.n).toString().replace(/0+$/,'')||'0';d=d.padEnd(k,'0').slice(0,k);return (neg?'−':'')+d[0]+(k>1?'.'+d.slice(1):'')+' × 10'+supStr(e)}
+/* best display of a value rounded to k sig figs (scientific notation when trailing zeros would be ambiguous) */
+function fmtSig(a,k){const {dec,place}=roundSig(a,k);if(place>0)return dStr(dec).replace('-','−');const s=dStr(dec);if(place===0&&!/0$/.test(s.replace('-','')))return s.replace('-','−');return sciStr(a,k)}
+const fmtPlace=(a,place)=>dStr(dRound(a,place)).replace('-','−');
+/* significant figures of a typed number */
+function sigOf(t){const p=parseNum(t);if(!p)return null;const m=p.mant,hasDot=m.includes('.'),ds=m.replace('.',''),first=ds.search(/[1-9]/),fp=(m.split('.')[1]||'');
+ const dp=fp.length-p.exp;if(first<0){const c=Math.max(1,fp.length);return {min:c,max:c,amb:false,dp,sci:p.sci,p}}
+ let last=ds.length-1;if(!hasDot)while(last>first&&ds[last]==='0')last--;const min=last-first+1,max=hasDot?min:ds.length-first;return {min,max,amb:max>min,dp,sci:p.sci,p}}
+const PLACE={'-2':'hundreds place','-1':'tens place','0':'ones place','1':'tenths place','2':'hundredths place','3':'thousandths place','4':'ten-thousandths place'};
+const placeName=p=>PLACE[p]||(p+' decimal places');
+const sfWord=n=>n+' significant figure'+(n===1?'':'s');
+/* grade a typed answer. spec: {sig:k} | {dp:place} ; exact = unrounded true value (Dec) */
+function grade(input,exact,spec,opt={}){const si=sigOf(input);if(!si)return {ok:false,kind:'format',msg:'Enter a number such as 4.57, 0.0068, or 3.5 × 10³ (you can type 3.5x10^3).'};
+ const v=toDec(si.p),target=spec.sig!=null?roundSig(exact,spec.sig).dec:dRound(exact,spec.dp),best=spec.sig!=null?fmtSig(exact,spec.sig):fmtPlace(exact,spec.dp);
+ const valOK=dEq(v,target),precOK=spec.sig!=null?(si.min<=spec.sig&&spec.sig<=si.max):(si.dp===spec.dp);
+ if(opt.needSci===true&&!si.sci)return {ok:false,kind:'form',msg:'Write this answer in scientific notation (for example 4.5 × 10³).'};
+ if(opt.needSci===false&&si.sci)return {ok:false,kind:'form',msg:'Write this answer in standard (ordinary) form, not scientific notation.'};
+ if(valOK&&precOK){if(si.amb&&spec.sig!=null&&(S.level===4||opt.strictAmb))return {ok:false,kind:'precision',msg:`${input} is ambiguous: its trailing zeros may or may not be significant. Write ${best} to show exactly ${sfWord(spec.sig)}.`};
+  return {ok:true,amb:si.amb&&spec.sig!=null,best,msg:si.amb&&spec.sig!=null?`Correct value. Tip: ${best} shows the precision without ambiguous zeros.`:''}}
+ const desc=si.amb?`${si.min}–${si.max} significant figures (ambiguous)`:sfWord(si.min);
+ const precMsg=spec.sig!=null?`Right digits, wrong precision: your answer has ${desc}, but it needs ${sfWord(spec.sig)}.${opt.why?' '+opt.why:''}`:`Right digits, wrong precision: your answer goes to the ${placeName(si.dp)}, but it must be rounded to the ${placeName(spec.dp)}.${opt.why?' '+opt.why:''}`;
+ if(valOK)return {ok:false,kind:'precision',msg:precMsg+(spec.sig!=null&&si.max<spec.sig?' Don’t drop zeros that show precision.':'')};
+ const extra=spec.sig!=null?si.min-spec.sig:si.dp-spec.dp;
+ if(dEq(v,exact)||(extra>=3&&si.dp>=0&&dEq(v,dRound(exact,si.dp))))return {ok:false,kind:'unrounded',msg:'That is the full calculator display. Round it to show only the precision the measurements justify.'};
+ const own=spec.sig!=null?(si.min===si.max?roundSig(exact,si.min).dec:null):(si.dp>=0?dRound(exact,si.dp):null);
+ if(own&&dEq(v,own))return {ok:false,kind:'precision',msg:precMsg};
+ return {ok:false,kind:'value',msg:opt.valueMsg||'The number itself is off. Recheck the arithmetic or the rounding (a discarded 5–9 rounds the last kept digit up).'}}
+/* per-character classification for the digit highlighter */
+function charKinds(str){const ch=[...str],dig=ch.map((c,i)=>/\d/.test(c)?i:-1).filter(i=>i>=0),hasDot=str.includes('.'),first=dig.find(i=>ch[i]!=='0');
+ let last=hasDot?dig[dig.length-1]:[...dig].reverse().find(i=>ch[i]!=='0');
+ return ch.map((c,i)=>{let k;if(c==='.')k='dot';else if(c==='-'||c==='−')k='sign';else if(first==null||i<first)k='lead';else if(i>last)k='amb';else if(c!=='0')k='nz';else k=dig.some(j=>j>i&&ch[j]!=='0')?'captive':'trail';return {c,k,sig:k==='nz'||k==='captive'||k==='trail'}})}
+const WHY={lead:'Leading zeros (before the first nonzero digit) are placeholders that locate the decimal point. They are not significant.',captive:'Zeros between nonzero digits (captive zeros) are always significant.',trail:'A trailing zero after a decimal point was recorded on purpose, so it is significant.',amb:'Trailing zeros in a whole number with no decimal point are ambiguous: they may or may not have been measured.',dot:'The decimal point is not a digit. Only digits can be significant.',nz:'All nonzero digits are significant.'};
+
+/* ---------- glossary (covalent naming) ---------- */
+const GL=[['covalent bond','A bond in which two nonmetal atoms share electrons.','the C=O bonds in CO₂'],
+ ['molecular compound','A compound made of molecules: groups of nonmetal atoms joined by covalent bonds.','H₂O, CO₂, SF₆'],
+ ['binary molecular compound','A molecular compound made of two different nonmetal elements, named with prefixes.','N₂O₄ → dinitrogen tetroxide'],
+ ['chemical formula','Symbols and subscripts that show which elements are in a compound and how many atoms of each.','PCl₅'],
+ ['molecular formula','The actual number of each kind of atom in one molecule. It is not reduced to a simpler ratio.','N₂O₄ (not NO₂)'],
+ ['chemical nomenclature','The system of rules for naming chemical substances.','ionic vs. molecular naming'],
+ ['greek prefix','A word part that tells how many atoms of an element are in a molecular formula: mono = 1, di = 2, tri = 3, …','tri- in phosphorus trichloride'],
+ ['subscript','A small number after a symbol showing how many atoms of that element are present. A subscript of 1 is not written.','the 4 in CCl₄'],
+ ['element symbol','One or two letters for an element. The first letter is capital, the second lowercase.','Cl, not CL'],
+ ['nonmetal','An element on the right side of the periodic table (plus hydrogen). Two nonmetals bond covalently.','C, N, O, S, Cl'],
+ ['ionic compound','A compound of cations and anions, usually a metal with a nonmetal (or a polyatomic ion). Named without prefixes.','MgCl₂ → magnesium chloride'],
+ ['vowel elision','Dropping the final a or o of a prefix before an element name that starts with o: mono + oxide → monoxide.','tetra + oxide → tetroxide']];
+const GDEF=Object.fromEntries(GL.map(g=>[g[0],g[1]]));
+const T=(w,l)=>`<button class="term" data-term="${w}">${l||w}</button>`;
+let glossSel=0;
+function renderGloss(){const g=GL[glossSel];$('#gloss').innerHTML=`<div class="row" style="justify-content:space-between"><h3>Glossary</h3><button class="btn ghost sm" id="glossClose">Close</button></div><div class="glossterms">${GL.map((x,i)=>`<button data-g="${i}" aria-pressed="${i===glossSel}">${x[0]}</button>`).join('')}</div><div class="glossdef" aria-live="polite"><div style="flex:1 1 260px"><b style="text-transform:capitalize">${g[0]}</b><p>${g[1]}</p></div><div class="eq">${g[2]}</div></div>`;
+ $$('#gloss [data-g]').forEach(b=>b.onclick=()=>{glossSel=+b.dataset.g;renderGloss()});$('#glossClose').onclick=()=>toggleGloss(false)}
+function toggleGloss(on){$('#gloss').hidden=!on;$('#glossBtn').setAttribute('aria-expanded',String(on));if(on)renderGloss()}
+/* ---------- shared UI helpers ---------- */
+function hint(id,text){if(S.level===4)return '';if(S.level===1)return `<p class="hint"><b>Hint:</b> ${text}</p>`;
+ return `<div><button class="btn ghost sm" data-hint="${id}" aria-expanded="false">Show hint</button><p class="hint" id="h-${id}" hidden><b>Hint:</b> ${text}</p></div>`}
+const starter=t=>S.level<=2?`<p class="starter">Sentence starter: ${t}</p>`:'';
+function mcHTML(key,q,st,opts={}){const a=st[key];const ok=a!=null&&q.o[a][1];
+ return `<fieldset class="mc" data-mc="${key}"><legend>${q.q}</legend>${sshuf(q.o.length,key).map(i=>`<label class="opt"><input type="radio" name="mc-${key}" value="${i}" ${a===i?'checked':''}><span>${q.o[i][0]}</span></label>`).join('')}
+ <p class="fb ${a==null?'':ok?'ok':'no'}" aria-live="polite">${a==null?'':(ok?'Correct. ':'Not quite. ')+(q.o[a][2]||'')}</p></fieldset>`}
+function wireMC(root,st,qs,after){$$('[data-mc]',root).forEach(fs=>{const key=fs.dataset.mc;$$('input',fs).forEach(r=>r.onchange=()=>{st[key]=+r.value;save();after?after():null})})}
+
+/* ---------- Bohr + Lewis drawings ---------- */
+function bohr(Z,ne,opts={}){const e=Object.values(EL).find(x=>x.Z===Z),N=e.A-Z,q=Z-ne,sh=shells(ne),R=[44,66,88,110];let s=`<svg class="atom" viewBox="0 0 260 260" role="img" aria-label="${e.name} ${q?'ion':'atom'}: ${Z} protons, ${N} neutrons, ${ne} electrons in shells ${cfg(ne)}">`;
+ const used=Math.max(sh.length,shells(Z).length);
+ for(let i=0;i<used;i++)s+=`<circle cx="130" cy="130" r="${R[i]}" fill="none" stroke="var(--line)" stroke-width="1.5" ${i>=sh.length?'stroke-dasharray="4 4"':''}/>`;
+ if(q)s+=`<circle cx="130" cy="130" r="${R[Math.max(0,sh.length-1)]+10}" fill="none" stroke="${q>0?'var(--cat)':'var(--an)'}" stroke-width="3" stroke-dasharray="7 5"/>`;
+ s+=`<circle cx="130" cy="130" r="28" fill="var(--panel2)" stroke="var(--muted)"/><text x="130" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="var(--pro)">${Z} p⁺</text><text x="130" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="var(--neu)">${N} n⁰</text>`;
+ sh.forEach((c,i)=>{for(let k=0;k<c;k++){const a=(-90+k*360/c+i*14)*Math.PI/180;s+=`<circle cx="${f1(130+R[i]*Math.cos(a))}" cy="${f1(130+R[i]*Math.sin(a))}" r="5.5" fill="var(--ele)" stroke="var(--particle-edge)"/>`}});
+ s+=`<text x="252" y="26" text-anchor="end" font-size="22" font-weight="700" fill="${q>0?'var(--cat)':q<0?'var(--an)':'var(--ink)'}">${e.sym}${sup(q)}</text>`;
+ return s+'</svg>'}
+function lewis(sym,dots,q){let s=`<svg class="lewis" viewBox="0 0 150 90" role="img" aria-label="Lewis diagram of ${sym}${q?sup(q):''} with ${q>0?0:dots} dots">`;
+ const cx=75,cy=47,D=[[0,-24],[24,0],[0,24],[-24,0]];
+ if(q>0){s+=`<text x="${cx}" y="${cy+9}" text-anchor="middle" font-size="28" font-weight="700" fill="var(--ink)">${sym}</text><text x="${cx+22}" y="${cy-8}" font-size="16" font-weight="700" fill="var(--cat)">${sup(q)}</text>`;return s+'</svg>'}
+ const n=q<0?8:dots;for(let side=0;side<4;side++){const cnt=(n>side?1:0)+(n>side+4?1:0),[dx,dy]=D[side];
+  for(let j=0;j<cnt;j++){const o=cnt===2?(j?6:-6):0,x=cx+dx+(side%2===0?o:0),y=cy+dy+(side%2===1?o:0)-1;s+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="3.6" fill="var(--ele)"/>`}}
+ s+=`<text x="${cx}" y="${cy+9}" text-anchor="middle" font-size="28" font-weight="700" fill="var(--ink)">${sym}</text>`;
+ if(q<0)s+=`<text x="${cx-40}" y="${cy+12}" font-size="40" fill="var(--muted)">[</text><text x="${cx+30}" y="${cy+12}" font-size="40" fill="var(--muted)">]</text><text x="${cx+44}" y="${cy-14}" font-size="16" font-weight="700" fill="var(--an)">${sup(q)}</text>`;
+ return s+'</svg>'}
+
+/* ==== MODULES ==== */
+/* ---------- naming data + engine ---------- */
+const ELN={H:['hydrogen','hydride'],B:['boron','boride'],C:['carbon','carbide'],N:['nitrogen','nitride'],O:['oxygen','oxide'],F:['fluorine','fluoride'],Si:['silicon','silicide'],P:['phosphorus','phosphide'],S:['sulfur','sulfide'],Cl:['chlorine','chloride'],Se:['selenium','selenide'],Br:['bromine','bromide'],I:['iodine','iodide'],Xe:['xenon','xenide']};
+const METALS=['Li','Na','K','Mg','Ca','Al','Fe','Cu','Zn','Ag','Ba'];
+const PRE=['','mono','di','tri','tetra','penta','hexa','hepta','octa','nona','deca'];
+const SUBS='₀₁₂₃₄₅₆₇₈₉',sub=t=>String(t).replace(/(?<=[A-Za-z)])\d+/g,d=>[...d].map(x=>SUBS[x]).join('')),unsub=t=>String(t).replace(/[₀-₉]/g,c=>String(SUBS.indexOf(c)));
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const molF=(a,x,b,y)=>a+(x>1?x:'')+b+(y>1?y:'');
+function joinPre(p,w){if(!p)return w;if(/[ao]$/.test(p)&&w[0]==='o')return p.slice(0,-1)+w;return p+w}
+const molName=(a,x,b,y)=>cap((x>1?PRE[x]:'')+ELN[a][0]+' '+joinPre(PRE[y],ELN[b][1]));
+const normN=t=>String(t||'').toLowerCase().replace(/[‐-–]/g,'-').replace(/\s+/g,' ').trim();
+function checkMolName(input,a,x,b,y){const t=normN(input),want=normN(molName(a,x,b,y));if(!t)return {ok:false,msg:'Type the name.'};if(t===want)return {ok:true};
+ const w=t.split(' '),w1=w[0]||'',w2=w.slice(1).join(' '),ide=ELN[b][1],el=ELN[b][0];
+ if(/\(|\b[iv]+\b/.test(t))return {ok:false,kind:'ionic',msg:'Binary molecular compounds use prefixes, not Roman numerals or charges.'};
+ if(w1.startsWith('mono'))return {ok:false,kind:'mono',msg:'The mono- prefix is omitted on the first element.'};
+ if(w2===el||w2.endsWith(el))return {ok:false,kind:'ide',msg:`The second element gets the ending -ide: ${el} → ${ide}.`};
+ if(w2===ide)return {ok:false,kind:'pre2',msg:'The second element needs a prefix to show how many atoms are present.'};
+ const raw=PRE[y]+ide;if(w2===raw&&raw!==joinPre(PRE[y],ide))return {ok:false,kind:'spell',msg:`Use the conventional spelling: ${PRE[y]} + ${ide} → ${joinPre(PRE[y],ide)} (the final vowel of the prefix is dropped before “o”).`};
+ const pn=s=>{for(let k=10;k>=1;k--){const p=PRE[k];if(s.startsWith(p)||s.startsWith(p.replace(/[ao]$/,'')+'o'))return k}return 0};
+ const fx=w1.endsWith(ELN[a][0])?(w1===ELN[a][0]?1:pn(w1)):null,fy=w2.endsWith(ide)?pn(w2):null;
+ if(fx!==null&&fy!==null&&(fx!==x||fy!==y))return {ok:false,kind:'count',msg:`Check the atom counts: ${molF(a,x,b,y)} has ${x} ${ELN[a][0]} atom${x>1?'s':''} (${x>1?PRE[x]+'-':'no prefix'}) and ${y} ${el} atom${y>1?'s':''} (${PRE[y]}-).`};
+ if(!w1.endsWith(ELN[a][0]))return {ok:false,msg:`Start with the first element’s name: ${ELN[a][0]}.`};
+ return {ok:false,msg:'Check the spelling of each part: prefix + first element, then prefix + second element ending in -ide.'}}
+function parseMol(input){let s=unsub(String(input||'').trim()).replace(/\s+/g,'');if(!s)return {err:'Type a formula.'};if(/[+\-⁺⁻^]/.test(s))return {err:'Molecular formulas have no ion charges.'};
+ const m=s.match(/^([A-Z][a-z]?)(\d*)([A-Z][a-z]?)(\d*)$/);if(!m)return {err:/^[a-z]/.test(s)||/[A-Z]{2}/.test(s)?'Check capitalization: each symbol starts with a capital letter and any second letter is lowercase (Cl, Si).':'Write two element symbols, each followed by its subscript (for example N2O4).'};
+ if(!ELN[m[1]]||!ELN[m[3]])return {err:`${!ELN[m[1]]?m[1]:m[3]} isn’t one of the nonmetal symbols used here. Check the symbol.`};
+ if(m[2]==='1'||m[4]==='1')return {err:'A subscript of 1 is not written: CO, not C1O1.'};
+ return {a:m[1],x:m[2]?+m[2]:1,b:m[3],y:m[4]?+m[4]:1}}
+const gcd2=(p,q)=>q?gcd2(q,p%q):p;
+function checkMolF(input,a,x,b,y){const p=parseMol(input);if(p.err)return {ok:false,msg:p.err};
+ if(p.a===b&&p.b===a)return {ok:false,kind:'order',msg:`Write the elements in the order they appear in the name: ${a} first, then ${b}.`};
+ if(p.a!==a||p.b!==b)return {ok:false,kind:'sym',msg:`Check the symbols: ${ELN[a][0]} = ${a}, ${ELN[b][0]} = ${b}.`};
+ if(p.x===x&&p.y===y)return {ok:true};
+ const g=gcd2(x,y);if(g>1&&p.x===x/g&&p.y===y/g)return {ok:false,kind:'reduce',msg:`Don’t reduce molecular formulas. The prefixes give the actual atom counts: ${sub(molF(a,x,b,y))} and ${sub(molF(a,x/g,b,y/g))} are different molecules.`};
+ if(p.x!==x&&x===1)return {ok:false,kind:'count',msg:`No prefix on the first element means one ${ELN[a][0]} atom.`};
+ return {ok:false,kind:'count',msg:`Convert each prefix to a subscript: ${x>1?PRE[x]+'- = '+x+', ':''}${PRE[y]}- = ${y}. Don’t crisscross charges for molecular compounds.`}}
+const fbP=f=>`<p class="fb ${f&&f[0]?'ok':'no'}" aria-live="polite">${f?esc(f[1]):''}</p>`;
+const fIn=(attrs,val,dis,lab)=>`<input ${attrs} value="${esc(val||'')}" ${dis?'disabled':''} autocomplete="off" spellcheck="false" aria-label="${lab}" class="fin ${dis?'ok':''}">`;
+const live=id=>`<span class="fprev" id="${id}" aria-hidden="true"></span>`;
+function wireLive(){$$('input.fin[data-live]').forEach(i=>{const p=$('#'+i.dataset.live);const up=()=>{if(p)p.textContent=i.value?sub(unsub(i.value)):''};i.addEventListener('input',up);up()})}
+/* simplified ball-and-stick: shows atom counts only, not the real 3-D shape */
+function molSVG(a,x,b,y){const ca='#cbd5e1',cb='#fde68a',R=17;let s='',cx=[];
+ if(x===1)cx=[[130,85]];else if(x===2)cx=[[100,85],[160,85]];else cx=Array.from({length:x},(_,i)=>[130+44*Math.cos(i*2*Math.PI/x),85+30*Math.sin(i*2*Math.PI/x)]);
+ const outer=[];for(let i=0;i<y;i++){const host=cx[i%cx.length],k=Math.floor(i/cx.length),per=Math.ceil(y/cx.length),ang=(cx.length===2?(i%2?0:Math.PI):0)+(k-(per-1)/2)*(cx.length===1?2*Math.PI/per:.95)+(cx.length===1?-Math.PI/2:0);outer.push([host[0]+56*Math.cos(ang),host[1]+56*Math.sin(ang),host])}
+ if(cx.length===2)s+=`<line x1="${cx[0][0]}" y1="85" x2="${cx[1][0]}" y2="85" stroke="var(--muted)" stroke-width="5"/>`;
+ outer.forEach(([X,Y,h])=>s+=`<line x1="${h[0]}" y1="${h[1]}" x2="${f1(X)}" y2="${f1(Y)}" stroke="var(--muted)" stroke-width="5"/>`);
+ outer.forEach(([X,Y])=>s+=`<circle cx="${f1(X)}" cy="${f1(Y)}" r="${R-3}" fill="${cb}" stroke="var(--particle-edge)"/><text x="${f1(X)}" y="${f1(Y+4)}" text-anchor="middle" font-size="11" font-weight="800" fill="#1a1a1a">${b}</text>`);
+ cx.forEach(([X,Y])=>s+=`<circle cx="${f1(X)}" cy="${f1(Y)}" r="${R}" fill="${ca}" stroke="var(--particle-edge)"/><text x="${f1(X)}" y="${f1(Y+4)}" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1a1a">${a}</text>`);
+ return `<figure class="molfig"><svg viewBox="0 0 260 170" style="width:100%;max-width:240px" role="img" aria-label="Simplified model: ${x} ${ELN[a][0]} and ${y} ${ELN[b][0]} atoms">${s}</svg><figcaption class="small muted">Simplified model: shows atom counts (${x} ${a}, ${y} ${b}), not the real 3-D shape.</figcaption></figure>`}
+function stopAnim(){}function calcToggle(){}
+
+/* ---------- Module 1: ionic or covalent? ---------- */
+const SORT1=[['NaCl','i','Na is a metal and Cl a nonmetal: ionic.'],['MgO','i','Mg (metal) + O (nonmetal): ionic.'],['CO2','c','C and O are both nonmetals: covalent molecular.'],['N2O4','c','Two nonmetals: covalent molecular.'],['CaCl2','i','Ca (metal) + Cl: ionic.'],['PCl3','c','P and Cl are nonmetals: covalent molecular.'],['SO3','c','Two nonmetals: covalent molecular.'],['Al2O3','i','Al (metal) + O: ionic.'],['SF6','c','Two nonmetals: covalent molecular.'],['NH4Cl','i','No metal, but NH₄⁺ (ammonium) is a polyatomic ion, so NH₄Cl is ionic.']];
+const Q1={q:'Why is CO₂ named carbon dioxide instead of carbon oxide?',o:[['The prefix di- shows that the formula has two oxygen atoms',1,'Molecular names use prefixes for atom counts, because covalent compounds aren’t built from fixed ion charges.'],['Because oxygen has a −2 charge',0,'Molecular compounds aren’t named from charges.'],['Carbon oxide is also correct',0,'Without a prefix, the name wouldn’t distinguish CO from CO₂.']]};
+const c1Done=()=>SORT1.every(x=>S.c1.sort[x[0]]===x[1])&&mcOK(Q1,S.c1.q,'q');
+const PTN=[['H',1,1],['He',18,1],['Li',1,2],['Be',2,2],['B',13,2],['C',14,2],['N',15,2],['O',16,2],['F',17,2],['Ne',18,2],['Na',1,3],['Mg',2,3],['Al',13,3],['Si',14,3],['P',15,3],['S',16,3],['Cl',17,3],['Ar',18,3],['K',1,4],['Ca',2,4],['Ga',13,4],['Ge',14,4],['As',15,4],['Se',16,4],['Br',17,4],['Kr',18,4]];
+const NONM=['H','He','C','N','O','F','Ne','P','S','Cl','Ar','Se','Br','Kr'],METL=['Li','Be','Na','Mg','Al','K','Ca','Ga'];
+const kindOf=s=>NONM.includes(s)?'nonmetal':METL.includes(s)?'metal':'metalloid';
+function c1(){const st=S.c1,uns=SORT1.filter(x=>st.sort[x[0]]==null),card=x=>{const v=st.sort[x[0]],ok=v===x[1];return `<div class="sitem ${v!=null?(ok?'okq':'noq'):''}" draggable="true" data-si="${x[0]}"><b class="eq">${sub(x[0])}</b><span class="sbtns"><button class="btn ghost sm" data-s1="${x[0]}" data-v="i" aria-pressed="${v==='i'}">Ionic</button><button class="btn ghost sm" data-s1="${x[0]}" data-v="c" aria-pressed="${v==='c'}">Covalent</button></span>${v!=null?`<small>${ok?'✓ '+x[2]:'Look for a metal or a polyatomic ion.'}</small>`:''}</div>`};
+ let grid='<div class="ptgrid8"><span></span>'+[1,2,13,14,15,16,17,18].map(g=>`<span class="hd">${g}</span>`).join('');for(let p=1;p<=4;p++){grid+=`<span class="hd">${p}</span>`;[1,2,13,14,15,16,17,18].forEach(g=>{const e=PTN.find(x=>x[1]===g&&x[2]===p);grid+=e?`<button class="ptc el k-${kindOf(e[0])} ${st.pt===e[0]?'sel':''}" data-pt1="${e[0]}" aria-label="${e[0]}: ${kindOf(e[0])}"><b>${e[0]}</b></button>`:'<span></span>'})}grid+='</div>';
+ return `<section><div class="shead"><div class="t"><p class="eyebrow">Module 1 · ${short()?4:5} min</p><h2>Ionic or covalent?</h2><p>Only <b>binary molecular compounds</b> (two different nonmetals) are named with prefixes. ${T('ionic compound','Ionic compounds')} use ionic naming rules.</p></div></div>
+ <div class="wide"><div class="card"><h3>Metal or nonmetal?</h3><p class="small">Click an element. Metals are left of the staircase; nonmetals are right (plus H).</p>${grid}<p class="small" aria-live="polite">${st.pt?`<b>${st.pt}</b> is a <b>${kindOf(st.pt)}</b>.`:''}</p></div>
+ <div class="stack"><div class="note"><b>Ionic compounds</b> usually contain a metal and a nonmetal, or a polyatomic ion. They are named without prefixes (NaCl → sodium chloride).</div><div class="note"><b>Binary molecular compounds</b> contain two different nonmetals. Prefixes give the atom counts, and the second element ends in -ide (CO₂ → carbon dioxide).</div><div class="note mis small"><b>Careful:</b> the metal/nonmetal rule is a starting point, not an absolute rule: NH₄Cl is ionic with no metal at all.</div></div></div>
+ <div class="card"><h3>Sort the compounds</h3><p class="small">Drag each card into a bin, or use its buttons.</p><div class="bins"><div class="bin" data-bin="i"><b>IONIC COMPOUND</b>${SORT1.filter(x=>st.sort[x[0]]==='i').map(card).join('')}</div><div class="bin" data-bin="c"><b>COVALENT MOLECULAR COMPOUND</b>${SORT1.filter(x=>st.sort[x[0]]==='c').map(card).join('')}</div></div>${uns.length?`<div class="tray">${uns.map(card).join('')}</div>`:''}</div>
+ <div class="card">${mcHTML('q',Q1,st.q)}</div></section>`}
+function c1w(){const st=S.c1,rr=()=>show('c1',true);wireMC($('#views'),st.q,null,rr);const put=(k,v)=>{st.sort[k]=v;save();rr()};
+ $$('[data-s1]').forEach(b=>b.onclick=()=>put(b.dataset.s1,b.dataset.v));$$('[data-si]').forEach(c=>c.ondragstart=e=>e.dataTransfer.setData('text/plain',c.dataset.si));
+ $$('[data-bin]').forEach(bn=>{bn.ondragover=e=>{e.preventDefault();bn.classList.add('over')};bn.ondragleave=()=>bn.classList.remove('over');bn.ondrop=e=>{e.preventDefault();put(e.dataTransfer.getData('text/plain'),bn.dataset.bin)}});
+ $$('[data-pt1]').forEach(b=>b.onclick=()=>{st.pt=b.dataset.pt1;save();rr()})}
+
+/* ---------- Module 2: Greek prefixes ---------- */
+const ROUNDS=()=>short()?[3,5,8,10,6]:[3,5,8,10,1,2,4,6];
+const CNT2=()=>{const a=[['C',1,'O',2],['N',2,'O',4],['P',1,'Cl',5],['S',1,'F',6]];return short()?a.filter((x,i)=>i!==2):a};
+const c2Done=()=>ROUNDS().every((n,i)=>S.c2.ok[i])&&CNT2().every(f=>S.c2.cnt[molF(...f)]&&S.c2.cnt[molF(...f)].ok);
+let fbC2={};
+const prefTable=()=>`<table class="tbl4 pref"><thead><tr><th scope="col">Number</th><th scope="col">Prefix</th></tr></thead><tbody>${PRE.slice(1).map((p,i)=>`<tr><td>${i+1}</td><td>${p}-</td></tr>`).join('')}</tbody></table>`;
+function c2(){const st=S.c2,R=ROUNDS(),i=Math.min(st.round||0,R.length-1),n=R[i],opts=sshuf(4,'r'+i+n).map(k=>[n,(n%10)+1,n>3?n-2:n+3,n>6?n-5:n+5][k]).filter((v,j,a)=>a.indexOf(v)===j),showRef=st.ref!=null?st.ref:i<4||S.level===1,allR=R.every((x,j)=>st.ok[j]);
+ return `<section><div class="shead"><div class="t"><p class="eyebrow">Module 2 · ${short()?5:7} min</p><h2>Master the Greek prefixes</h2><p>Prefixes tell how many atoms of each element are in a binary molecular compound. Important rule: <b>mono- is usually omitted on the first element</b> (CO is carbon monoxide, not monocarbon monoxide).</p></div></div>
+ <div class="wide"><div class="card"><h3>Prefix practice</h3><p class="small">Round ${i+1} of ${R.length} · correct ${R.filter((x,j)=>st.ok[j]).length}</p><div class="bignum" aria-live="polite">${n}</div><p>Which Greek prefix represents this number?</p>
+  <div class="chips">${opts.map(v=>`<button data-pr="${v}" aria-pressed="${st.ans[i]===v}" ${st.ok[i]?'disabled':''}>${PRE[v]}-</button>`).join('')}</div>${fbP(fbC2.r)}
+  <div class="row"><button class="btn ghost sm" id="prPrev" ${i===0?'disabled':''}>◀ Back</button><button class="btn sm" id="prNext" ${st.ok[i]&&i<R.length-1?'':'disabled'}>Next ▶</button>${allR?'<span class="badge ok">All rounds correct ✓</span>':''}</div></div>
+ <div class="stack"><div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Prefix chart</h3><button class="btn ghost sm" id="refT" aria-expanded="${showRef}">${showRef?'Hide':'Show'}</button></div>${showRef?prefTable():'<p class="small muted">Hidden: try from memory. Scaffolding fades after round 4.</p>'}</div></div></div>
+ <div class="card"><h3>Atom counter</h3><p class="small">Count each kind of atom, then choose the prefix for each element.</p><div class="pgrid">${CNT2().map(f=>{const k=molF(...f),s=st.cnt[k]=st.cnt[k]||{};return `<div class="pq ${s.ok?'okq':''}"><b class="bigf">${sub(k)}</b>
+  <div class="row"><label class="fld" style="max-width:120px"><span>${ELN[f[0]][0]} atoms</span><input data-cn="${k}" data-t="x" inputmode="numeric" value="${esc(s.x||'')}" ${s.ok?'disabled':''}></label><label class="fld" style="max-width:150px"><span>prefix</span><select data-cn="${k}" data-t="px" ${s.ok?'disabled':''}><option value="">–</option><option value="0" ${s.px==='0'?'selected':''}>(none: omit mono-)</option>${PRE.slice(1).map((p,j)=>`<option value="${j+1}" ${s.px==String(j+1)?'selected':''}>${p}-</option>`).join('')}</select></label></div>
+  <div class="row"><label class="fld" style="max-width:120px"><span>${ELN[f[2]][0]} atoms</span><input data-cn="${k}" data-t="y" inputmode="numeric" value="${esc(s.y||'')}" ${s.ok?'disabled':''}></label><label class="fld" style="max-width:150px"><span>prefix</span><select data-cn="${k}" data-t="py" ${s.ok?'disabled':''}><option value="">–</option>${PRE.slice(1).map((p,j)=>`<option value="${j+1}" ${s.py==String(j+1)?'selected':''}>${p}-</option>`).join('')}</select></label></div>
+  ${s.ok?`<small>✓ ${molName(...f)}</small>`:`<button class="btn sm" data-cc="${k}" style="justify-self:start">Check</button>`}${fbP(fbC2[k])}</div>`}).join('')}</div></div>
+ <div class="note mis"><b>Misconceptions:</b> prefixes tell the <b>number of atoms</b>, not a charge. And mono- is not used on the first element.</div></section>`}
+function c2w(){const st=S.c2,rr=()=>show('c2',true),R=ROUNDS(),i=Math.min(st.round||0,R.length-1);
+ $$('[data-pr]').forEach(b=>b.onclick=()=>{const v=+b.dataset.pr;st.ans[i]=v;if(v===R[i]){st.ok[i]=1;fbC2.r=[true,`✓ ${R[i]} = ${PRE[R[i]]}-`]}else fbC2.r=[false,`${PRE[v]}- means ${v}. Try again.`];save();rr()});
+ $('#prPrev').onclick=()=>{st.round=i-1;delete fbC2.r;save();rr()};$('#prNext').onclick=()=>{st.round=i+1;delete fbC2.r;save();rr()};
+ $('#refT').onclick=()=>{const cur=st.ref!=null?st.ref:i<4||S.level===1;st.ref=!cur;save();rr()};
+ $$('[data-cn]').forEach(e=>{const h=()=>{st.cnt[e.dataset.cn][e.dataset.t]=e.value;save()};e.oninput=h;e.onchange=h});
+ $$('[data-cc]').forEach(b=>b.onclick=()=>{const k=b.dataset.cc,f=CNT2().find(x=>molF(...x)===k),s=st.cnt[k],m=[];
+  if(+s.x!==f[1])m.push(`count the ${ELN[f[0]][0]} atoms again (no subscript means 1)`);if(+s.y!==f[3])m.push(`count the ${ELN[f[2]][0]} atoms again`);
+  if(+s.x===f[1]&&s.px!==String(f[1]>1?f[1]:0))m.push(f[1]===1?'the first element has 1 atom: omit mono-':`${f[1]} atoms → ${PRE[f[1]]}-`);if(+s.y===f[3]&&s.py!==String(f[3]))m.push(`${f[3]} atoms → ${PRE[f[3]]}-`);
+  if(m.length)fbC2[k]=[false,cap(m.join('; '))+'.'];else{s.ok=true;fbC2[k]=[true,'✓']}save();rr()})}
+
+/* ---------- Module 3: naming covalent compounds ---------- */
+const PR3=()=>{const a=[['C',1,'O',1],['C',1,'O',2],['S',1,'O',2],['S',1,'O',3],['N',1,'O',1],['N',1,'O',2],['N',2,'O',1],['N',2,'O',3],['N',2,'O',4],['N',2,'O',5],['P',1,'Cl',3],['P',1,'Cl',5],['S',1,'F',6],['C',1,'Cl',4]];return short()?a.filter((x,i)=>[0,1,3,8,9,10,12,13].includes(i)):a};
+const c3Done=()=>PR3().every(f=>S.c3.t[molF(...f)]&&S.c3.t[molF(...f)].done);
+let fbC3={};
+const ELOPT=['C','N','O','S','P','F','Cl','I'];
+function c3(){const st=S.c3,L=PR3(),cur=st.cur&&L.some(f=>molF(...f)===st.cur)?st.cur:molF(...L[0]),f=L.find(x=>molF(...x)===cur),[a,x,b,y]=f,s=st.t[cur]=st.t[cur]||{},fb=fbC3[cur];
+ const opt=(t,list,lab)=>`<label class="fld" style="max-width:170px"><span>${lab}</span><select data-b3="${t}" ${s.bOK?'disabled':''}><option value="">–</option>${list.map(([v,l])=>`<option value="${v}" ${String(s[t])===String(v)?'selected':''}>${l}</option>`).join('')}</select></label>`;
+ const preOpts=[['0','(none)'],...PRE.slice(1).map((p,i)=>[String(i+1),p+'-'])];
+ return `<section><div class="shead"><div class="t"><p class="eyebrow">Module 3 · ${short()?7:10} min</p><h2>Naming covalent compounds</h2><p><b>1</b> first element · <b>2</b> count its atoms · <b>3</b> add the prefix (omit mono-) · <b>4</b> second element · <b>5</b> its prefix · <b>6</b> change the ending to <b>-ide</b> · <b>7</b> apply spelling conventions (monoxide, tetroxide, pentoxide).</p></div></div>
+ <details class="prefdet"><summary>Prefix chart (hide it when you no longer need it)</summary>${prefTable()}</details>
+ <div class="grid2">${[['C',1,'O',1,'1 C → no prefix; 1 O → mono + oxide → monoxide'],['N',2,'O',4,'tetra + oxide → tetroxide (vowel dropped)'],['N',2,'O',5,'penta + oxide → pentoxide'],['I',2,'O',5,'di + iodine keeps both i’s: diiodine']].map(([a1,x1,b1,y1,n])=>`<div class="note"><b class="eq">${sub(molF(a1,x1,b1,y1))}</b> → <b>${molName(a1,x1,b1,y1)}</b><br><small>${n}</small></div>`).join('')}</div>
+ <div class="card"><div class="chips" role="group" aria-label="Practice compounds">${L.map(g=>`<button data-c3="${molF(...g)}" aria-pressed="${molF(...g)===cur}">${sub(molF(...g))}${st.t[molF(...g)]&&st.t[molF(...g)].done?' ✓':''}</button>`).join('')}</div>
+  <div class="row" style="align-items:center"><div style="flex:1 1 260px"><h3 class="bigf">${sub(cur)}</h3>${molSVG(a,x,b,y)}</div>
+  <div class="stack" style="flex:2 1 320px;gap:8px"><div class="row">${opt('e1',ELOPT.map(e=>[e,ELN[e][0]]),'First element')}${opt('p1',preOpts,'First prefix')}</div><div class="row">${opt('e2',ELOPT.map(e=>[e,ELN[e][0]]),'Second element')}${opt('p2',preOpts,'Second prefix')}${opt('end',[['ide','-ide'],['ate','-ate'],['keep','(keep element name)']],'Ending')}</div>
+   ${s.bOK?`<p class="small">Combined: <b>${molName(a,x,b,y)}</b>${PRE[y]&&/[ao]$/.test(PRE[y])&&ELN[b][1][0]==='o'?` (${PRE[y]} + ${ELN[b][1]} → ${joinPre(PRE[y],ELN[b][1])})`:''}</p><div class="row"><label class="fld" style="max-width:300px"><span>Now type the full name yourself</span><input data-n3 value="${esc(s.name||'')}" ${s.done?'disabled class="ok"':''} autocomplete="off"></label>${s.done?'':'<button class="btn sm" id="nc3">Check name</button>'}</div>`:'<button class="btn sm" id="bc3" style="justify-self:start">Check parts</button>'}${fbP(fb)}${hint('c3'+cur,'Count atoms from the subscripts (no subscript = 1). Only the second element always gets a prefix.')}</div></div></div>
+ <div class="note mis"><b>Misconceptions:</b> covalent compounds aren’t named from ion charges, and they don’t use Roman numerals. The second element’s name always changes to -ide. CO and CO₂ are different compounds with different properties.</div></section>`}
+function c3w(){const st=S.c3,rr=()=>show('c3',true),L=PR3(),cur=st.cur&&L.some(f=>molF(...f)===st.cur)?st.cur:molF(...L[0]),[a,x,b,y]=L.find(f=>molF(...f)===cur),s=st.t[cur];
+ $$('[data-c3]').forEach(bt=>bt.onclick=()=>{st.cur=bt.dataset.c3;save();rr()});
+ $$('[data-b3]').forEach(e=>e.onchange=()=>{s[e.dataset.b3]=e.value;save()});
+ const bc=$('#bc3');if(bc)bc.onclick=()=>{const m=[];if(s.e1!==a)m.push(`the first element is ${ELN[a][0]}`);if(s.p1!==String(x>1?x:0))m.push(x===1?(s.p1==='1'?'the mono- prefix is omitted on the first element':`there is 1 ${ELN[a][0]} atom: no prefix`):`${x} ${ELN[a][0]} atoms → ${PRE[x]}-`);
+  if(s.e2!==b)m.push(`the second element is ${ELN[b][0]}`);if(s.p2!==String(y))m.push(s.p2==='0'?'the second element needs a prefix to show how many atoms are present':`${y} ${ELN[b][0]} atom${y>1?'s':''} → ${PRE[y]}-`);if(s.end!=='ide')m.push('the second element ends in -ide');
+  if(m.length)fbC3[cur]=[false,cap(m.join('; '))+'.'];else{s.bOK=true;fbC3[cur]=[true,'✓ All parts correct.']}save();rr()};
+ const ni=$('[data-n3]');if(ni)ni.oninput=()=>{s.name=ni.value;save()};
+ const nc=$('#nc3');if(nc)nc.onclick=()=>{const r=checkMolName(s.name,a,x,b,y);if(r.ok){s.done=true;fbC3[cur]=[true,'✓ '+molName(a,x,b,y)+'.']}else fbC3[cur]=[false,r.msg];save();rr()}}
+
+/* ---------- Module 4: writing molecular formulas ---------- */
+const PR4=()=>{const a=[['C',1,'O',1],['C',1,'O',2],['S',1,'O',2],['S',1,'O',3],['N',1,'Cl',3],['P',1,'Cl',5],['N',2,'O',1],['N',2,'O',4],['N',2,'O',5],['C',1,'Cl',4],['S',1,'F',6],['I',2,'O',5]];return short()?a.filter((x,i)=>[1,3,4,7,8,10,11].includes(i)):a};
+const c4Done=()=>PR4().every(f=>S.c4.p[molF(...f)]&&S.c4.p[molF(...f)].done)&&S.c4.bdone>=2;
+let fbC4={};
+const SYMS=['C','N','O','S','P','F','Cl','I','Si','Br'];
+function c4(){const st=S.c4,B=st.b,L=PR4(),bi=st.bi||0,tg=[['N',2,'O',3],['P',2,'O',5],['S',1,'F',6]][bi%3];
+ const sel=(t,list,lab)=>`<label class="fld" style="max-width:140px"><span>${lab}</span><select data-b4="${t}"><option value="">–</option>${list.map(v=>`<option ${String(B[t])===String(v)?'selected':''}>${v}</option>`).join('')}</select></label>`;
+ const prev=B.a&&B.b&&B.x&&B.y?sub(molF(B.a,+B.x,B.b,+B.y)):'';
+ return `<section><div class="shead"><div class="t"><p class="eyebrow">Module 4 · ${short()?6:9} min</p><h2>Writing molecular formulas</h2><p><b>1</b> write the first element’s symbol · <b>2</b> no prefix = 1 atom, otherwise prefix → subscript · <b>3</b> write the second element’s symbol · <b>4</b> its prefix → subscript · <b>5</b> don’t write subscripts of 1.</p></div></div>
+ <details class="prefdet"><summary>Prefix chart</summary>${prefTable()}</details>
+ <div class="grid2">${[['C',1,'O',2,'no first prefix = 1 C; di- = 2 O'],['N',2,'O',3,'di- = 2 N; tri- = 3 O'],['S',1,'F',6,'1 S; hexa- = 6 F']].map(([a,x,b,y,n])=>`<div class="note"><b>${molName(a,x,b,y)}</b> → <b class="eq">${sub(molF(a,x,b,y))}</b><br><small>${n}</small></div>`).join('')}
+  <div class="note"><b>Diphosphorus pentoxide</b> → <b class="eq">P₂O₅</b><br><small>This is the formula the name indicates. The real substance called phosphorus pentoxide is made of P₄O₁₀ molecules.</small></div></div>
+ <div class="wide"><div class="card"><h3>Formula builder</h3><p>Build: <b>${molName(...tg)}</b></p><div class="row">${sel('a',SYMS,'First symbol')}${sel('x',[1,2,3,4,5,6,7,8,9,10],'Atoms')}${sel('b',SYMS,'Second symbol')}${sel('y',[1,2,3,4,5,6,7,8,9,10],'Atoms')}</div>
+  <p class="fprevbig">Formula: <b>${prev||'—'}</b></p><div class="row"><button class="btn sm" id="bc4">Check</button>${st.bok?'<button class="btn ghost sm" id="bn4">Next compound ▶</button>':''}</div>${fbP(fbC4.b)}<p class="small muted">Built correctly: ${st.bdone||0} (build at least 2)</p></div>
+ <div class="stack"><div class="note mis"><b>Molecular ≠ ionic:</b> don’t crisscross charges. The prefixes give the atom counts directly. And don’t reduce: dinitrogen tetroxide is <b>N₂O₄</b>, a different molecule from NO₂. (Compare ionic Ca₂O₂, which <b>must</b> be simplified to CaO.)</div></div></div>
+ <div class="card"><h3>Practice: write the formula</h3><p class="small">Type subscripts as plain numbers (N2O4); they display as subscripts.</p><div class="pgrid">${L.map(f=>{const k=molF(...f),s=st.p[k]=st.p[k]||{};return `<div class="pq ${s.done?'okq':''}"><b>${molName(...f)}</b><div class="row">${fIn(`data-p4="${k}" data-live="l4${k}"`,s.v,s.done,'Formula for '+molName(...f))}${live('l4'+k)}${s.done?'':`<button class="btn sm" data-pc4="${k}">Check</button>`}</div>${fbP(fbC4[k])}</div>`}).join('')}</div></div></section>`}
+function c4w(){const st=S.c4,rr=()=>show('c4',true),bi=st.bi||0,tg=[['N',2,'O',3],['P',2,'O',5],['S',1,'F',6]][bi%3];
+ $$('[data-b4]').forEach(e=>e.onchange=()=>{st.b[e.dataset.b4]=e.value;st.bok=false;save();rr()});
+ $('#bc4').onclick=()=>{const B=st.b;if(!(B.a&&B.b&&B.x&&B.y)){fbC4.b=[false,'Choose both symbols and both atom counts.'];rr();return}const r=checkMolF(molF(B.a,+B.x,B.b,+B.y),...tg);if(r.ok){if(!st.bok){st.bok=true;st.bdone=(st.bdone||0)+1}fbC4.b=[true,'✓ '+sub(molF(...tg))]}else fbC4.b=[false,r.msg];save();rr()};
+ const bn=$('#bn4');if(bn)bn.onclick=()=>{st.bi=bi+1;st.b={};st.bok=false;delete fbC4.b;save();rr()};
+ $$('[data-p4]').forEach(i=>i.oninput=()=>{st.p[i.dataset.p4].v=i.value;save()});
+ $$('[data-pc4]').forEach(b=>b.onclick=()=>{const k=b.dataset.pc4,f=PR4().find(x=>molF(...x)===k),s=st.p[k],r=checkMolF(s.v,...f);if(r.ok){s.done=true;fbC4[k]=[true,'✓ '+sub(k)]}else fbC4[k]=[false,r.msg];save();rr()});wireLive()}
+
+/* ---------- Module 5: find and fix ---------- */
+const FIX=[{id:'A',given:'CO₂',wrong:'Monocarbon dioxide',parts:['Monocarbon','dioxide'],bad:'Monocarbon',t:'name',f:['C',1,'O',2],r:['Omit mono- on the first element','The second element needs -ate','Carbon has a charge of +4']},
+ {id:'B',given:'CO',wrong:'Carbon oxide',parts:['Carbon','oxide'],bad:'oxide',t:'name',f:['C',1,'O',1],r:['The second element always needs a prefix','Oxygen needs a Roman numeral','The first element needs mono-']},
+ {id:'C',given:'N₂O₄',wrong:'Dinitrogen tetraoxide',parts:['Dinitrogen','tetraoxide'],bad:'tetraoxide',t:'name',f:['N',2,'O',4],r:['Conventional vowel contraction: tetra + oxide → tetroxide','Nitrogen should not have a prefix','Oxide should be oxygen']},
+ {id:'D',given:'Dinitrogen tetroxide',wrong:'NO₂',parts:['N (1 atom)','O₂ (2 atoms)','both counts'],bad:'both counts',t:'formula',f:['N',2,'O',4],r:['Molecular subscripts must match the prefixes; don’t reduce','Formulas are always written in lowest terms','The charges cancel to NO₂']},
+ {id:'E',given:'Sulfur hexafluoride',wrong:'S₂F₆',parts:['S₂','F₆'],bad:'S₂',t:'formula',f:['S',1,'F',6],r:['No prefix on the first element means one sulfur atom','Hexa- means 2','Fluorine needs a subscript of 1']},
+ {id:'F',given:'MgCl₂',wrong:'Magnesium dichloride',parts:['Magnesium','dichloride'],bad:'dichloride',t:'ionic',r:['MgCl₂ is ionic (metal + nonmetal), so no prefixes: magnesium chloride','Chlorine needs the prefix tri-','Magnesium needs mono-']}];
+const c5Done=()=>FIX.every(x=>S.c5.t[x.id]&&S.c5.t[x.id].done);
+let fbC5={};
+function c5(){const st=S.c5;
+ return `<section><div class="shead"><div class="t"><p class="eyebrow">Module 5 · ${short()?4:6} min</p><h2>Naming Detective: find the mistake!</h2><p>Each answer below has one mistake. Click the incorrect part, type the correction, then choose the rule.</p></div></div>
+ <div class="grid2">${FIX.map(x=>{const s=st.t[x.id]=st.t[x.id]||{},rs=sshuf(3,'f'+x.id).map(i=>x.r[i]);return `<div class="card ${s.done?'okcard':''}"><h3>Challenge ${x.id}</h3><p>${x.t==='formula'?'Name':'Formula'}: <b class="eq">${x.given}</b> · Incorrect ${x.t==='formula'?'formula':'name'}: <b class="wrongx">${x.wrong}</b></p>
+  <p class="small"><b>1.</b> Which part is wrong?</p><div class="chips">${x.parts.map(p=>`<button data-fp="${x.id}" data-v="${p}" aria-pressed="${s.part===p}" ${s.partOK?'disabled':''}>${p}</button>`).join('')}</div>
+  ${s.partOK?`<div class="row"><label class="fld" style="max-width:260px"><span><b>2.</b> Correct ${x.t==='formula'?'formula':'name'}</span>${x.t==='formula'?fIn(`data-fi="${x.id}" data-live="l5${x.id}"`,s.v,s.vOK,'Corrected formula'):`<input data-fi="${x.id}" value="${esc(s.v||'')}" ${s.vOK?'disabled class="ok"':''} autocomplete="off" aria-label="Corrected name">`}</label>${x.t==='formula'?live('l5'+x.id):''}${s.vOK?'':`<button class="btn sm" data-fc="${x.id}">Check</button>`}</div>`:''}
+  ${s.vOK?`<label class="fld"><span><b>3.</b> Which rule applies?</span><select data-fr="${x.id}" ${s.done?'disabled':''}><option value="">choose…</option>${rs.map(r=>`<option ${s.r===r?'selected':''}>${r}</option>`).join('')}</select></label>`:''}${fbP(fbC5[x.id])}</div>`}).join('')}</div></section>`}
+function c5w(){const st=S.c5,rr=()=>show('c5',true),X=id=>FIX.find(x=>x.id===id);
+ $$('[data-fp]').forEach(b=>b.onclick=()=>{const x=X(b.dataset.fp),s=st.t[x.id];s.part=b.dataset.v;if(s.part===x.bad){s.partOK=true;fbC5[x.id]=[true,'✓ That’s the mistake.']}else fbC5[x.id]=[false,'That part follows the rules. Look at the other part.'];save();rr()});
+ $$('[data-fi]').forEach(i=>i.oninput=()=>{st.t[i.dataset.fi].v=i.value;save()});
+ $$('[data-fc]').forEach(b=>b.onclick=()=>{const x=X(b.dataset.fc),s=st.t[x.id];let r;if(x.t==='name')r=checkMolName(s.v,...x.f);else if(x.t==='formula')r=checkMolF(s.v,...x.f);else r=normN(s.v)==='magnesium chloride'?{ok:true}:{ok:false,msg:/di|mono|tri/.test(normN(s.v))?'Ionic compounds are named without prefixes.':'Name the metal, then the nonmetal with -ide.'};
+  if(r.ok){s.vOK=true;fbC5[x.id]=[true,'✓ Correct. Now choose the rule.']}else fbC5[x.id]=[false,r.msg];save();rr()});
+ $$('[data-fr]').forEach(e=>e.onchange=()=>{const x=X(e.dataset.fr),s=st.t[x.id];s.r=e.value;if(s.r===x.r[0]){s.done=true;fbC5[x.id]=[true,'✓ '+x.r[0]+'.']}else fbC5[x.id]=[false,'Not that rule. Which rule did the incorrect answer break?'];save();rr()});wireLive()}
+
+/* ---------- Module 6: mastery ---------- */
+const MQ=[{m:'A',f:['C',1,'O',2],t:['name','pre']},{m:'A',f:['N',2,'O',4],t:['name','pre','spell']},{m:'A',f:['S',1,'O',3],t:['name','pre']},{m:'A',f:['P',1,'Cl',5],t:['name','pre']},{m:'A',f:['S',1,'F',6],t:['name','pre']},{m:'A',f:['C',1,'Cl',4],t:['name','pre']},
+ {m:'B',f:['C',1,'O',1],t:['form','pre','spell']},{m:'B',f:['S',1,'O',2],t:['form','pre']},{m:'B',f:['N',2,'O',3],t:['form','pre']},{m:'B',f:['N',1,'Cl',3],t:['form','pre']},{m:'B',f:['P',1,'Cl',5],t:['form','pre']},{m:'B',f:['N',2,'O',5],t:['form','pre','spell']},
+ {m:'C',ionic:'NaCl',want:'sodium chloride',t:['ionic']},{m:'C',f:['P',1,'Cl',3],t:['ionic','name']}];
+const MCAT=[['pre','Prefix recognition'],['name','Naming compounds'],['form','Writing molecular formulas'],['spell','Spelling conventions'],['ionic','Ionic vs. covalent naming']];
+function gradeM(q,v){if(q.m==='B')return checkMolF(v,...q.f);if(q.ionic)return normN(v)===q.want?{ok:true}:{ok:false,msg:/mono|di|tri/.test(normN(v))?'NaCl is ionic (metal + nonmetal): no prefixes. Sodium chloride.':'NaCl is ionic: name the metal, then the nonmetal with -ide: sodium chloride.'};return checkMolName(v,...q.f)}
+const ansM=q=>q.m==='B'?sub(molF(...q.f)):q.ionic?'Sodium chloride':molName(...q.f);
+const promptM=q=>q.m==='B'?`Formula for: <b>${molName(...q.f)}</b>`:`Name: <b class="bigf">${sub(q.ionic||molF(...q.f))}</b>${q.m==='C'?' <span class="small muted">(ionic or covalent? use the right system)</span>':''}`;
+function c6(){const st=S.m6,res=st.res,sb=st.sub,N=MQ.length;
+ const item=(q,i)=>{const v=st.a[i]||'',r=res&&res[i],lock=sb||(r&&r.ok),cls=sb&&r?(r.ok?'ok':'no'):'';return `<div class="fq ${cls}"><div class="qh"><span class="qn">${i+1}.</span>${sb&&r?`<span class="badge ${r.ok?'ok':'no'}">${r.ok?'correct':'review'}</span>`:''}</div><p>${promptM(q)}</p><div class="row">${q.m==='B'?fIn(`data-mq="${i}" data-live="lm${i}"`,v,lock,'Answer '+(i+1)).replace('class="fin ok"','class="fin"'):`<input data-mq="${i}" value="${esc(v)}" ${lock?'disabled':''} autocomplete="off" aria-label="Answer ${i+1}" style="max-width:300px">`}${q.m==='B'?live('lm'+i):''}</div>${sb&&r&&!r.ok?`<p class="exp">${esc(r.msg)} Correct: <b>${esc(ansM(q))}</b></p>`:''}</div>`};
+ const c=res?res.filter(r=>r.ok).length:0,na=MQ.filter((q,i)=>String(st.a[i]||'').trim()).length;
+ return `<section><div class="shead"><div class="t"><p class="eyebrow">Module 6 · ${short()?5:8} min</p><h2>Molecular Naming Detective: Name It or Formula It!</h2><p>Type every answer. Feedback appears after you submit.</p></div></div>
+ ${!sb?`<div class="progress"><span class="lbl">Answered</span><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${N}" aria-valuenow="${na}" aria-label="Questions answered"><i id="ansBar" style="width:${na/N*100}%"></i></div><span class="lbl" id="ansN">${na} of ${N}</span></div>`:''}
+ ${sb&&res?`<div class="card"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><p class="scoreline">${c}/${N} · ${Math.round(c/N*100)}%</p>${st.first!=null&&st.first!==c?`<p>First try ${st.first}/${N}</p>`:''}</div>${c<N?'<button class="btn" id="retry">Retry missed questions</button>':''}</div><table class="tbl4"><thead><tr><th scope="col">Skill</th><th scope="col">Score</th></tr></thead><tbody>${MCAT.map(([k,l])=>{const ix=MQ.map((q,i)=>q.t.includes(k)?i:-1).filter(i=>i>=0);return `<tr><td>${l}</td><td>${ix.filter(i=>res[i].ok).length}/${ix.length}</td></tr>`}).join('')}</tbody></table></div>`:''}
+ <div class="grid2"><div class="stack"><h3>Mode A: name the compound</h3>${MQ.map((q,i)=>q.m==='A'?item(q,i):'').join('')}</div><div class="stack"><h3>Mode B: write the formula</h3>${MQ.map((q,i)=>q.m==='B'?item(q,i):'').join('')}<h3>Ionic or covalent?</h3>${MQ.map((q,i)=>q.m==='C'?item(q,i):'').join('')}</div></div>
+ ${!sb?`<div class="row"><button class="btn" id="aSubmit">Submit</button><span class="fb no" id="aMsg"></span></div>`:''}
+ ${sb&&res?`<div class="card"><h3>Results summary</h3><label class="fld" style="max-width:320px">Your name<input id="nameIn" value="${esc(S.name)}" autocomplete="off"></label><textarea id="report" readonly aria-label="Results summary">${esc(report())}</textarea><div class="row"><button class="btn ghost" id="copyR">Copy summary</button><span class="small" id="copyMsg" aria-live="polite"></span></div></div>`:''}</section>`}
+function report(){const st=S.m6,res=st.res||[],N=MQ.length,c=res.filter(r=>r&&r.ok).length,L=['','Beginning','Developing','Approaching','Proficient'][S.level];
+ return `Covalent Compound Naming Lesson: results\nName: ${S.name||'(not entered)'}\nClass mode: ${S.mode===30?'30-minute':'45-minute'} · Level: ${L}\n\nModules\n${visMods().filter(m=>m[0]!=='c6').map(([k,t])=>`${t}: ${DONE[k]()?'complete':'not yet'}`).join('\n')}\n\nMastery challenge: ${c}/${N} (${Math.round(c/N*100)}%)${st.first!=null?` · first try ${st.first}/${N}`:''}\n${MCAT.map(([k,l])=>{const ix=MQ.map((q,i)=>q.t.includes(k)?i:-1).filter(i=>i>=0);return `• ${l}: ${ix.filter(i=>res[i]&&res[i].ok).length}/${ix.length}`}).join('\n')}`}
+function c6w(){const st=S.m6,N=MQ.length,rr=()=>show('c6',true);
+ const upd=()=>{const k=MQ.filter((q,i)=>String(st.a[i]||'').trim()).length,b=$('#ansBar'),n=$('#ansN');if(b)b.style.width=k/N*100+'%';if(n)n.textContent=k+' of '+N};
+ $$('[data-mq]').forEach(i=>i.oninput=()=>{st.a[i.dataset.mq]=i.value;save();upd()});
+ const sb=$('#aSubmit');if(sb)sb.onclick=()=>{const miss=MQ.map((q,i)=>String(st.a[i]||'').trim()?null:i+1).filter(Boolean);if(miss.length){$('#aMsg').textContent='Answer every question first (missing: '+miss.join(', ')+').';return}
+  st.res=MQ.map((q,i)=>{const r=gradeM(q,st.a[i]);return {ok:r.ok,msg:r.msg||''}});if(st.first==null)st.first=st.res.filter(r=>r.ok).length;st.sub=true;save();rr()};
+ const rt=$('#retry');if(rt)rt.onclick=()=>{st.res.forEach((r,i)=>{if(!r.ok)st.a[i]=''});st.sub=false;save();rr()};
+ const ni=$('#nameIn');if(ni)ni.oninput=()=>{S.name=ni.value;save();$('#report').value=report()};
+ const cp=$('#copyR');if(cp)cp.onclick=()=>{const tx=$('#report'),ok=()=>$('#copyMsg').textContent='Copied.',bad=()=>{tx.focus();tx.select();$('#copyMsg').textContent='Press Ctrl+C (⌘C) to copy.'};try{navigator.clipboard.writeText(tx.value).then(ok,bad)}catch(e){bad()}};wireLive()}
+
+/* ---------- module table ---------- */
+const MODSF=()=>{const m=short();return [['c1','Ionic or covalent?',m?'4':'5'],['c2','Greek prefixes',m?'5':'7'],['c3','Naming compounds',m?'7':'10'],['c4','Writing formulas',m?'6':'9'],['c5','Find the mistake',m?'4':'6'],['c6','Mastery challenge',m?'5':'8']]};
+const LBL={c1:'Module 1',c2:'Module 2',c3:'Module 3',c4:'Module 4',c5:'Module 5',c6:'Module 6'};
+const DONE={c1:c1Done,c2:c2Done,c3:c3Done,c4:c4Done,c5:c5Done,c6:()=>!!(S.m6.sub&&S.m6.res)};
+const VIEWS={c1:[c1,c1w],c2:[c2,c2w],c3:[c3,c3w],c4:[c4,c4w],c5:[c5,c5w],c6:[c6,c6w]};
+
+/* ---------- chrome ---------- */
+const visMods=()=>MODSF();
+function refresh(){const vm=visMods();$('#rail').innerHTML=vm.map(([k,t,m])=>`<button data-go="${k}" aria-current="${S.view===k}" class="${DONE[k]()?'done':''}"><span class="n">${LBL[k]} · ${m} min${DONE[k]()?' ✓':''}</span><span class="t">${t}</span></button>`).join('');
+ const core=vm.filter(m=>m[0]!=='mx'),d=core.filter(([k])=>DONE[k]()).length;$('#progress').innerHTML=`<span class="lbl">Progress</span><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${core.length}" aria-valuenow="${d}" aria-label="Modules complete"><i style="width:${d/core.length*100}%"></i></div><span class="lbl">${d} of ${core.length} modules · ${S.mode===30?'30-min streamlined':'45-min plan'}</span>`}
+function show(k,keep){if(!VIEWS[k]||(k==='mx'&&S.mode!==45))k='c1';if(k!==S.view){try{speechSynthesis.cancel()}catch(e){}}const y=scrollY,ae=document.activeElement,fk=ae&&ae.getAttribute&&ae.getAttribute('data-key');S.view=k;save();$('#views').innerHTML=VIEWS[k][0]();VIEWS[k][1]();refresh();if(keep)scrollTo(0,y);if(fk){const el=document.querySelector(`#views [data-key="${CSS.escape(fk)}"]`);if(el)el.focus()}}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){show(g.dataset.go);return}
+ const h=e.target.closest('[data-hint]');if(h){const p=$('#h-'+h.dataset.hint);if(p){p.hidden=!p.hidden;h.setAttribute('aria-expanded',String(!p.hidden));h.textContent=p.hidden?'Show hint':'Hide hint'}return}
+ const tm=e.target.closest('[data-term]');$$('.tip').forEach(x=>x.remove());if(tm){const d=document.createElement('div');d.className='tip';d.setAttribute('role','tooltip');d.textContent=GDEF[tm.dataset.term]||'';document.body.appendChild(d);const b=tm.getBoundingClientRect();d.style.left=Math.max(8,Math.min(innerWidth-296,b.left+scrollX))+'px';d.style.top=(b.bottom+scrollY+6)+'px'}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.tip').forEach(x=>x.remove());const cp=document.getElementById('calcPanel');if(cp&&!cp.hidden)calcToggle(false)}});
+$('#modeSel').value=String(S.mode);$('#modeSel').onchange=e=>{S.mode=+e.target.value;save();show(S.view)};
+$('#lvlSel').value=String(S.level);$('#lvlSel').onchange=e=>{S.level=+e.target.value;save();show(S.view,true)};
+$('#glossBtn').onclick=()=>toggleGloss($('#gloss').hidden);
+if(!('speechSynthesis' in window))$('#readBtn').hidden=true;
+let readOn=false;try{readOn=localStorage.getItem('read-aloud')==='on'}catch(e){}const readNow=()=>{try{speechSynthesis.cancel();const t=$('#views .shead .t');if(t)speechSynthesis.speak(new SpeechSynthesisUtterance(t.textContent.replace(/\s+/g,' ')))}catch(e){}};const applyRead=()=>{const b=$('#readBtn');b.textContent='Read aloud: '+(readOn?'on':'off');b.setAttribute('aria-pressed',String(readOn));b.setAttribute('aria-label','Read aloud is '+(readOn?'on':'off')+'. When on, each module’s introduction is read aloud.')};$('#readBtn').onclick=()=>{readOn=!readOn;try{localStorage.setItem('read-aloud',readOn?'on':'off')}catch(e){}applyRead();if(readOn)readNow();else{try{speechSynthesis.cancel()}catch(e){}}};applyRead();{const _show=show;show=function(k,keep){const pv=S.view;_show(k,keep);if(readOn&&S.view!==pv)setTimeout(readNow,60)}}
+const applyMotion=()=>{document.body.classList.toggle('still',S.still);$('#motionBtn').setAttribute('aria-pressed',String(S.still));$('#motionBtn').textContent='Reduce motion: '+(S.still?'on':'off')};
+$('#motionBtn').onclick=()=>{S.still=!S.still;save();applyMotion();show(S.view,true)};
+const hostTheme=document.documentElement.getAttribute('data-theme');
+const THEMES=['auto','light','dark'],TNAME={auto:'Auto',light:'Light',dark:'Dark'};
+let themePref='auto';try{const tp=localStorage.getItem('theme-pref');if(THEMES.includes(tp))themePref=tp}catch(e){}
+const applyTheme=()=>{const r=document.documentElement;if(themePref==='auto'){if(hostTheme!==null)r.setAttribute('data-theme',hostTheme);else r.removeAttribute('data-theme')}else r.setAttribute('data-theme',themePref);
+  const nx=THEMES[(THEMES.indexOf(themePref)+1)%3],b=$('#themeBtn');b.textContent='Theme: '+TNAME[themePref];
+  b.setAttribute('aria-label','Color theme: '+TNAME[themePref]+(themePref==='auto'?' (follows system setting)':'')+'. Activate to switch to '+TNAME[nx]+'.')};
+$('#themeBtn').onclick=()=>{themePref=THEMES[(THEMES.indexOf(themePref)+1)%3];try{localStorage.setItem('theme-pref',themePref)}catch(e){}applyTheme()};
+applyTheme();applyMotion();show(location.hash.slice(1)||S.view);
+
+/* ---------- printable lab report (shared) ---------- */
+const PRK='chem-student-info';
+function prInfo(){try{return JSON.parse(localStorage.getItem(PRK)||'{}')||{}}catch(e){return {}}}
+function prStore(o){try{localStorage.setItem(PRK,JSON.stringify(o))}catch(e){}}
+function prOpen(){const p=document.getElementById('prPanel'),i=prInfo();p.innerHTML=`<div class="row" style="justify-content:space-between"><h3>Print</h3><button class="btn ghost sm" id="prClose">Cancel</button></div>
+ <p class="small">Fill in your information, then choose <b>Print</b>. To submit online, pick <b>Save as PDF</b> as the printer, then upload the file.</p>
+ <div class="fields"><label class="fld">Name<input id="prName" autocomplete="name" value="${esc(i.name||S.name||'')}"></label><label class="fld">Class / period<input id="prPeriod" value="${esc(i.period||'')}"></label><label class="fld">Teacher<input id="prTeacher" value="${esc(i.teacher||'')}"></label></div>
+ <label class="small"><input type="checkbox" id="prAll" ${i.all===false?'':'checked'}> Include every module page (uncheck for a one-page summary)</label>
+ <div class="row"><button class="btn" id="prGo">🖨 Print / Save as PDF</button><span class="small fb no" id="prMsg"></span></div>`;
+ p.hidden=false;document.getElementById('printBtn').setAttribute('aria-expanded','true');document.getElementById('prName').focus();
+ document.getElementById('prClose').onclick=prCloseP;document.getElementById('prGo').onclick=prGo}
+function prCloseP(){const p=document.getElementById('prPanel');p.hidden=true;document.getElementById('printBtn').setAttribute('aria-expanded','false')}
+function prBuild(o){const snap=JSON.stringify(S),vis=visMods(),L=['','Beginning','Developing','Approaching','Proficient'][S.level]||'';
+ const rows=vis.map(([k,t],i)=>`<tr><td>${k==='mx'?'Extension':'Module '+(i+1)}</td><td>${t}</td><td>${DONE[k]()?'✓ Complete':'Not yet'}</td></tr>`).join('');
+ const done=vis.filter(([k])=>k!=='mx'&&DONE[k]()).length,core=vis.filter(([k])=>k!=='mx').length;
+ let rep='';try{if(S.m6&&S.m6.sub&&typeof report==='function')rep=report()}catch(e){}
+ let body='';if(o.all){if(typeof printBody==='function'){try{body=printBody()}catch(e){body='<p>(Could not print the diagrams.)</p>'}}
+  else vis.forEach(([k,t],i)=>{try{body+=`<section class="pr-mod"><p class="pr-tag">${esc(document.title)} · ${k==='mx'?'Extension':'Module '+(i+1)}: ${esc(t)} · ${esc(o.name||'')}</p>${VIEWS[k][0]()}</section>`}catch(e){body+=`<section class="pr-mod"><p>(Could not print ${esc(t)}.)</p></section>`}})}
+ S=JSON.parse(snap);
+ const d=new Date(),date=d.toLocaleDateString(undefined,{year:'numeric',month:'long',day:'numeric'});
+ return `<div class="pr-cover"><p class="pr-tag">Regents Chemistry</p><h1>${esc(document.title)}: Lab Report</h1>
+ <table class="pr-info"><tr><th>Name</th><td>${esc(o.name)||'&nbsp;'}</td><th>Class / period</th><td>${esc(o.period)||'&nbsp;'}</td></tr><tr><th>Date</th><td>${date}</td><th>Teacher</th><td>${esc(o.teacher)||'&nbsp;'}</td></tr></table>
+ <p><b>Modules complete:</b> ${done} of ${core} · Level: ${L} · ${S.mode===30?'30-minute':'full-length'} plan</p>
+ <table class="pr-status"><thead><tr><th>#</th><th>Module</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table>
+ <h2>Assessment results</h2>${rep?`<pre class="pr-rep">${esc(rep)}</pre>`:'<p>The final assessment has not been submitted yet.</p>'}
+ <p class="pr-sign">Student signature: ______________________________</p></div>${body}`}
+function prGo(){const name=document.getElementById('prName').value.trim(),period=document.getElementById('prPeriod').value.trim(),teacher=document.getElementById('prTeacher').value.trim(),all=document.getElementById('prAll').checked;
+ if(!name){document.getElementById('prMsg').textContent='Please enter your name first.';document.getElementById('prName').focus();return}
+ prStore({name,period,teacher,all});S.name=name;save();
+ let out=document.getElementById('printReport');if(!out){out=document.createElement('div');out.id='printReport';document.body.appendChild(out)}
+ out.innerHTML=prBuild({name,period,teacher,all});show(S.view,true);
+ const root=document.documentElement,prevTheme=root.getAttribute('data-theme');root.setAttribute('data-theme','light');document.body.classList.add('printing');
+ const done=()=>{document.body.classList.remove('printing');if(prevTheme===null)root.removeAttribute('data-theme');else root.setAttribute('data-theme',prevTheme);window.removeEventListener('afterprint',done)};
+ window.addEventListener('afterprint',done);prCloseP();setTimeout(()=>{try{window.print()}catch(e){}setTimeout(()=>{if(!window.matchMedia||!matchMedia('print').matches)done()},500)},60)}
+document.getElementById('printBtn').onclick=()=>{const p=document.getElementById('prPanel');if(p.hidden)prOpen();else prCloseP()};
+})();
+</script>
+
+</body>
+</html>
